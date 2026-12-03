@@ -94,6 +94,12 @@ const config: Config = {
         src: 'img/dfreds-logo.svg',
       },
       items: [
+        {
+          type: 'docSidebar',
+          sidebarId: 'modulesSidebar',
+          label: 'Docs',
+          position: 'left',
+        },
         { to: 'blog', label: 'Blog', position: 'left' },
         {
           type: 'search',
