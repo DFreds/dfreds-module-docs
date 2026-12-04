@@ -2,7 +2,7 @@
 import triggersImg from '@site/docs/premium-modules/triggers/img/triggers-config.png';
 import statusEffectsImg from '@site/docs/premium-modules/status-effects/img/status-effects.png';
 import clipboardImg from '@site/docs/premium-modules/clipboard/img/clipboard-tokens.png';
-import pickyUiImg from '@site/docs/premium-modules/picky-ui/img/picky-ui.png';
+import pickyUiImg from '@site/docs/premium-modules/picky-ui/img/hide-directories.gif';
 import comprehensiveKeybindsImg from '@site/docs/premium-modules/comprehensive-keybinds/img/keybindings.png';
 
 import convenientEffectsImg from '@site/docs/free-modules/convenient-effects/img/convenient-effects-app.png';

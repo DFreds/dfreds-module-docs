@@ -30,7 +30,7 @@ the section itself is hidden.
 Choices are per player and stored per game system, so a layout set up in one
 system does not carry into a world running another.
 
-![Picky UI](./img/picky-ui.png)
+![Hiding sidebar directories with the Directories Configuration](./img/hide-directories.gif)
 
 ## Features
 
@@ -66,12 +66,12 @@ up in one system will not carry over to a world running a different one.
 
 Configure the HUD on tokens, tiles, and drawings:
 
-![Directories Config](./img/hud-config.png)
+![The HUD Configuration window](./img/hud-config.png)
 
 Configure the sidebar directories:
 
-![Directories Config](./img/directories-config.png)
+![The Directories Configuration window](./img/directories-config.png)
 
 Configure the scene controls:
 
-![Scene Controls Config](./img/scene-controls-config.png)
+![The Scene Controls Configuration window](./img/scene-controls-config.png)
