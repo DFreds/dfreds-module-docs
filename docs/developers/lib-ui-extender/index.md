@@ -49,7 +49,7 @@ This menu is restricted to Game Masters. It is read-only and exists for
 debugging - nothing in it changes how the library behaves.
 :::
 
-![Registration](./img/registration.png)
+![The Registration Config window](./img/registration.png)
 
 ## Usage
 
@@ -146,7 +146,7 @@ Hooks.once("uiExtender.init", (uiExtender) => {
 A scene control tool is a button that is located on a specific layer. Under the
 hood, this uses the `getSceneControlButtons` hook.
 
-![Scene Control](./img/scene-control.png)
+![A scene control tool added by DFreds Clipboard](./img/scene-control.png)
 
 ```js
 registerSceneControlTool(input: SceneControlToolInput)
@@ -188,7 +188,7 @@ warning. Use `registerSceneControlTool` instead.
 
 A HUD button is a button located on a specific item on the canvas when you right click. Under the hood, this uses the `render${type}HUD` hook.
 
-![HUD Button](./img/hud-button.png)
+![A token HUD button added by DFreds Status Effects](./img/hud-button.png)
 
 ```js
 registerHudButton(input: HudButtonInput)
@@ -283,7 +283,7 @@ export function mySampleModule() {
 
 A sidebar directory is a button located on the sidebar.
 
-![Sidebar Directory](./img/sidebar-directory.png)
+![A sidebar directory added by DFreds Convenient Effects](./img/sidebar-directory.png)
 
 ```js
 registerDirectory(input: DirectoryInput)
