@@ -12,7 +12,7 @@ tags:
 <img src="https://img.shields.io/badge/Any%20System-00aaaa?style=for-the-badge"/>
 <a target="_blank" href="https://foundryvtt.com/packages/dfreds-status-effects"><img src="https://img.shields.io/badge/Download-2e2e2e?style=for-the-badge"/></a>
 <br />
-<img src="https://img.shields.io/badge/Version-v3.2.6-007ec6?style=for-the-badge&labelColor=555555" />
+<img src="https://img.shields.io/badge/Version-v3.2.7-007ec6?style=for-the-badge&labelColor=555555" />
 <img src="https://img.shields.io/badge/14-fe6a1f?style=for-the-badge&logo=foundryvirtualtabletop&label=Foundry%20Version" />
 <br/>
 <br/>
@@ -26,7 +26,7 @@ HUD. A configuration sheet lets you create, edit, and drag-and-drop to reorder
 them, so you can add custom statuses for your own mechanics or cut the default
 set down to what your campaign actually uses.
 
-![Status Effects](./img/status-effects.png)
+![Custom status effects in the token HUD](./img/status-effects.png)
 
 ## Features
 
@@ -40,6 +40,11 @@ set down to what your campaign actually uses.
 - Adds a button to the Settings sidebar that opens the config sheet
 - Effects added from Convenient Effects are toggled through Convenient Effects
 - Provides an API for use in macros and other modules
+
+Click the status effects button in the token HUD, then click an effect to
+toggle it, or right-click it to toggle it as an overlay:
+
+![Toggling status effects from the token HUD](./img/token-hud.gif)
 
 ## Settings
 
@@ -59,7 +64,11 @@ can see it.
 
 Configure your status effects:
 
-![Config](./img/config.png)
+![The Status Effects config window](./img/config.png)
+
+Click **Add New Status Effect** to create your own:
+
+![Adding a new status effect](./img/add-status-effect.gif)
 
 ## Required Modules
 
