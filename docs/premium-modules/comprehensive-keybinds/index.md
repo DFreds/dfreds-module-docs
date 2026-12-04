@@ -27,7 +27,7 @@ within them, and switching sidebar directories. It also binds toggling directory
 expansion, changing the message mode, and closing the most recent window. Every
 keybind is rebindable through Foundry's own controls configuration.
 
-![Keybindings](./img/keybindings.png)
+![The module's keybindings in Controls Configuration](./img/keybindings.png)
 
 ## Features
 
@@ -46,3 +46,13 @@ keybind is rebindable through Foundry's own controls configuration.
     - Default keybinding is Shift + Escape
   - Closing all open windows
     - No default keybinding. Bind Close Active App to Escape and this to Shift + Escape to swap Foundry's default Escape behavior
+
+Switch scene controls with Ctrl + a number, and the tools within them with
+Ctrl + Shift + a number:
+
+![Switching scene controls and tools with the keyboard](./img/scene-controls.gif)
+
+Switch sidebar directories with Shift + Alt + a number, and collapse or expand
+the sidebar with Alt + Backspace:
+
+![Switching sidebar directories with the keyboard](./img/directories.gif)
