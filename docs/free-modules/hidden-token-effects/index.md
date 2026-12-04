@@ -25,7 +25,16 @@ not have sufficient ownership of the effect. A single setting sets the ownership
 level required to see them, so players see the icons on their own tokens but not
 on everyone else's. Overlay effects are always shown regardless.
 
-![Hidden Token Effects](./img/hidden-token-effects.png)
+The Game Master sees every effect icon:
+
+![The Game Master's view, with every effect icon shown](./img/gm-view.png)
+
+A player who owns only the Cleric sees the Cleric's icons. On the Bandit and
+the Bandit Archer, which the player does not own, the icons are hidden. The
+large Burning overlay on the Bandit Archer still shows, because overlays always
+appear:
+
+![A player's view of the same tokens](./img/player-view.png)
 
 ## Features
 

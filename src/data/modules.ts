@@ -12,7 +12,7 @@ import notificationsImg from '@site/docs/free-modules/notifications/img/notifica
 import chatPinsImg from '@site/docs/free-modules/chat-pins/img/chat-pins.png';
 import pocketChangeImg from '@site/docs/free-modules/pocket-change/img/generate-currency.png';
 import effectsToChatImg from '@site/docs/free-modules/effects-to-chat/img/showcase.png';
-import hiddenTokenEffectsImg from '@site/docs/free-modules/hidden-token-effects/img/hidden-token-effects.png';
+import hiddenTokenEffectsImg from '@site/docs/free-modules/hidden-token-effects/img/player-view.png';
 import obviousSettingsImg from '@site/docs/free-modules/obvious-settings/img/showcase.png';
 
 export type ModuleTier = 'Early Access' | 'Supporter' | 'Free';
