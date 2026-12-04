@@ -25,12 +25,17 @@ clear at a glance: a globe icon for world settings that apply to everyone, and a
 user icon for client settings that are personal to each player. It also flags
 any setting that is no longer at its default and shows what that default was.
 
-![Obvious Settings](./img/showcase.png)
+![Scope icons, and a changed setting marked with its default](./img/showcase.png)
 
 ## Features
 
 - Displays what settings are client based or world based
 - Shows when a setting is not set to its default value
+
+After a setting is changed and saved, it is marked the next time the settings
+window opens:
+
+![Changing a setting and seeing it marked](./img/change-setting.gif)
 
 ## Settings
 
