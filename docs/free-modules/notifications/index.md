@@ -36,9 +36,17 @@ on.
 - Adds developer-defined action buttons to notifications, which remain usable from the history
 - Supports everything the default notifications do, including permanent, progress, and localized messages
 
-![Notifications](./img/notifications.png)
+![Each type of notification, and one with action buttons](./img/notifications.png)
 
-![History](./img/history.png)
+Notifications appear as they arrive, and action buttons run when clicked:
+
+![Notifications arriving and an action button being clicked](./img/notifications.gif)
+
+The history directory keeps every notification. Right-click one to mute it:
+
+![Opening the history and muting a notification](./img/history.gif)
+
+![The notification history directory](./img/history.png)
 
 ## Settings
 
