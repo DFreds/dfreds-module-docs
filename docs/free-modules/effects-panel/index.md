@@ -27,7 +27,7 @@ expiration status, then click again to close it - only one is shown at a time.
 Double-click opens its configuration, and right-click enables, disables, or
 deletes it depending on your settings.
 
-![Effects Panel](./img/effects-panel.png)
+![The Effects Panel with the details of an effect open](./img/effects-panel.png)
 
 ## Features
 
@@ -49,12 +49,18 @@ deletes it depending on your settings.
 - Use `{{token.<path>}}` in an effect or item description to show a value from
   the token, such as `{{token.name}}`
 
+Select a token, then click an effect to see its details:
+
+![Selecting a token and clicking effects in the panel](./img/effects-panel.gif)
+
 ## Showing and Hiding Individual Effects
 
 The toggle button (sliders icon) at the top of the panel enters **manage mode**,
 where every effect is shown with an eye badge. Click an effect's icon to flip
 whether it shows (open eye) or hides (crossed-out eye). Click the toggle again to
 exit; right-click it to clear all choices.
+
+![Hiding an effect in manage mode](./img/manage-mode.gif)
 
 Choices are per player, keyed by effect name, and override the visibility
 settings - so you can leave **Show Passive Effects** off and still pin a passive
