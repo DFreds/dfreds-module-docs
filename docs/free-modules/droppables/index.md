@@ -70,17 +70,21 @@ Hold **Shift** while dropping an unlinked actor to show the
 ## Examples
 
 ### Folder Dropping
-![Dropping Actors](./img/droppables.gif)
-![Dropping Journals](./img/droppables2.gif)
+![Dropping a folder of actors onto the canvas as a line](./img/droppables.gif)
+![Dropping a folder of journal entries onto the canvas as pins](./img/droppables2.gif)
 
 ### File Dropping on Token Layer
-![Dropping Tokens](./img/droppable-tokens.gif)
+![Dropping an image file onto the token layer](./img/droppable-tokens.gif)
 
-### File Dropping on Tiles Layer  
-![Dropping Tiles](./img/droppable-tiles.gif)
+### File Dropping on Tiles Layer
+![Dropping an image file onto the tiles layer](./img/droppable-tiles.gif)
 
 ### File Dropping on Sounds Layer
-![Dropping Sounds](./img/droppable-sounds.gif)
+![Dropping an audio file onto the sounds layer](./img/droppable-sounds.gif)
 
 ### File Dropping on Notes Layer
-![Dropping Notes](./img/droppable-notes.gif)
+![Dropping an image file onto the notes layer](./img/droppable-notes.gif)
+
+### File Dropping on a Sidebar Directory
+
+![Dropping an image file onto the Actors directory](./img/droppable-sidebar.gif)
