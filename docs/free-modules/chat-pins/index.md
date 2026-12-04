@@ -25,7 +25,7 @@ collect in a separate Chat Pin Log, opened from the pin icon above the chat box,
 where you can manage them or jump back to the original message. Flushing the
 chat log leaves them intact.
 
-![Chat Pins](./img/chat-pins.png)
+![The Chat Pins Log next to the chat log](./img/chat-pins.png)
 
 ## Features
 
@@ -33,6 +33,15 @@ chat log leaves them intact.
 - View an entirely separate chat log of all the pinned messages by pressing the button above the message box
 - Jump to the location of the pin in the main chat log by right-clicking it in the pinned chat log
 - When flushing the entire chat log, all pinned messages will remain
+
+Right-click a message and choose **Pin Message**:
+
+![Pinning a chat message](./img/pin-message.gif)
+
+Open the Chat Pins Log with the pin button above the message box. Right-click a
+pin and choose **Jump to Pin** to scroll the chat log to it:
+
+![Opening the Chat Pins Log and jumping to a pin](./img/pin-log.gif)
 
 ## Settings
 
