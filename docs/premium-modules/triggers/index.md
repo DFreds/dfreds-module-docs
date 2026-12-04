@@ -47,7 +47,11 @@ predefined action can still run as a macro or script.
 
 The [Examples](./examples) page lists what each of them does.
 
-![Configure Triggers](./img/triggers-config.png)
+![The Triggers window with the basic examples loaded](./img/triggers-config.png)
+
+For example, turn on the trigger that announces a pause, then pause the game:
+
+![Turning on a trigger and seeing it run](./img/pause-trigger.gif)
 
 ## Advanced Usage
 

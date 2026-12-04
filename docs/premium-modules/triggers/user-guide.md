@@ -8,13 +8,13 @@ Triggers are created and edited from **Configure Triggers** in the module
 settings. Each one is built on three tabs: the event to watch for, the filters
 that narrow it down, and the actions to run.
 
-![Configure Triggers](./img/triggers-config.png)
+![The Triggers window](./img/triggers-config.png)
 
 ## Events
 
 An event decides what the trigger watches for.
 
-![Event Tab](./img/trigger-config-event.png)
+![The Event tab](./img/trigger-config-event.png)
 
 | Group          | Events                                                              |
 | -------------- | ------------------------------------------------------------------- |
@@ -36,7 +36,7 @@ and lets conditions see what that property held before the change.
 
 Filters decide whether a trigger that heard its event should actually run.
 
-![Filters Tab](./img/trigger-config-filters.png)
+![The Filters tab](./img/trigger-config-filters.png)
 
 **Applies To** narrows by document. Leave it on any document, drag in specific
 documents, or pick document types.
@@ -70,7 +70,7 @@ Actions run in order from top to bottom and can be reordered by dragging. If one
 of them fails, the rest are skipped, which is covered under
 [Execution](#execution).
 
-![Actions Tab](./img/trigger-config-actions.png)
+![The Actions tab](./img/trigger-config-actions.png)
 
 | Group            | Actions                                                                                                                                              |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
