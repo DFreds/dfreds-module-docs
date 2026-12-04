@@ -25,7 +25,7 @@ from, or expires on an actor, so effect changes are visible without digging
 through actor sheets. Messages can include the effect's description, and who
 sees them is controlled by role.
 
-![Effects to Chat](./img/showcase.png)
+![Applying and removing effects posts chat messages](./img/effects-to-chat.gif)
 
 ## Features
 
@@ -36,6 +36,8 @@ sees them is controlled by role.
 - Optionally send the messages to the owners of the affected actor, regardless of role
 - Aura effects from Chris's Premades are not sent to chat, since they are added
   and removed as tokens move
+
+![Chat messages for effects that were applied and removed](./img/showcase.png)
 
 ## Settings
 
