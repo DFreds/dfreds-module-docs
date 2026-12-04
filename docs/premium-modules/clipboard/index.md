@@ -36,37 +36,22 @@ into another.
 
 ## Showcase
 
-### Tokens
+Open the clipboard from the clipboard button in the layer's tools. Each copy
+with Ctrl + C adds an entry, and objects copied together share one entry:
 
-![Clipboard Tokens](./img/clipboard-tokens.png)
+![Copying tokens into the clipboard history](./img/copy-tokens.gif)
 
-### Tiles
+Right-click an older entry and choose **Copy**, then paste it with Ctrl + V:
 
-![Clipboard Tiles](./img/clipboard-tiles.png)
+![Pasting an older entry from the clipboard history](./img/paste-from-history.gif)
 
-### Drawings
+Each layer keeps its own history. Tokens:
 
-![Clipboard Drawings](./img/clipboard-drawings.png)
+![The clipboard history for tokens](./img/clipboard-tokens.png)
 
-### Walls
+Walls:
 
-![Clipboard Walls](./img/clipboard-walls.png)
-
-### Lights
-
-![Clipboard Lights](./img/clipboard-lights.png)
-
-### Sounds
-
-![Clipboard Sounds](./img/clipboard-sounds.png)
-
-### Regions
-
-![Clipboard Regions](./img/clipboard-regions.png)
-
-### Notes
-
-![Clipboard Notes](./img/clipboard-notes.png)
+![The clipboard history for walls](./img/clipboard-walls.png)
 
 ## Settings
 
