@@ -6,7 +6,7 @@ Convenient Effects adds a new directory to the sidebar.
 
 When the Convenient Effects tab is selected in the sidebar, the app opens showing multiple collapsed folders. You can expand or collapse any folder and hover over an effect for a brief description of what it does. To apply an effect, select any number of tokens on the canvas and then select the effect you want from the list. This will toggle it on or off for all selected tokens.
 
-![Convenient Effects App](./img/convenient-effects-app.png)
+![The Convenient Effects app in the sidebar](./img/convenient-effects-app.png)
 
 You can also click and drag any effect from the Convenient Effects app onto an actor sheet to apply it to that actor. This is useful for when that actor isn't currently on the canvas.
 
@@ -14,7 +14,7 @@ You can also click and drag any effect from the Convenient Effects app onto an a
 
 Certain effects have multiple types of effects to choose from when adding or removing them. For instance, Enhance Ability has six different effects to choose from. These nested effects are indicated by a multiple trees icon in the app. When chosen, a dialog is displayed allowing you to choose which of the nested effects to apply.
 
-![Nested Effects Dialog](./img/nested-effects.png)
+![Choosing a nested effect](./img/nested-effects.png)
 
 **Note**: Built-in nested effects are hidden by default. They can be shown as normal in the Convenient Effects app by toggling the Show Nested Effects icon in the app as indicated by the tree.
 
@@ -32,27 +32,27 @@ Convenient Effects allows you to create your own effects using the standard acti
 
 New folders can be created by clicking the "Create Folder" button.
 
-![Creating Folders](./img/creating-folders.png)
+![The Create Folder dialog](./img/creating-folders.png)
 
 ### Creating New Effects
 
 New effects can be created by either pressing the "Create Effect" button or by right clicking and existing effect and clicking "Duplicate".
 
-![Creating Effects](./img/creating-effects.png)
+![The context menu of an effect](./img/creating-effects.png)
 
 If you choose to create a new effect, you're presented with the active effect config sheet with all the default values. If you choose to duplicate an effect, all values will be filled in with the duplicated effects values.
 
-![Active Effect Sheet](./img/active-effect-sheet.png)
+![The active effect sheet](./img/active-effect-sheet.png)
 
 From here, you can also turn open the Convenient Config to modify additional Convenient Effect configuration options.
 
-![Convenient Config](./img/convenient-config.png)
+![The Convenient Config window](./img/convenient-config.png)
 
 ### Importing/Exporting Custom Effects
 
 Any effect folders can be imported from a JSON file or exported to a JSON file. This is helpful when you want to transfer effects between worlds.
 
-![Import/Export Effects](./img/import-export-effects.png)
+![The context menu of a folder, with Export Data and Import Data](./img/import-export-effects.png)
 
 To export the effects, right-click a folder and click the "Export Data" menu item. This will open a native file handler which allows you to rename the file. Please do not change the file extension from `.json`.
 
@@ -64,7 +64,7 @@ To import custom effects, right-click a folder and click the "Import Data" menu 
 
 In the case that a system has pre-defined effects, the "View Backups" button can be clicked to view any of the initial effects.
 
-![Backup Effects](./img/backup-effects.png)
+![The Backup Convenient Effects window](./img/backup-effects.png)
 
 You can restore a single effect by clicking and dragging it to the desired folder in the regular app.
 
@@ -149,13 +149,15 @@ Each effect included in Convenient Effects can be customized before being added.
 
 ## Integrating with Midi-QoL
 
-Midi-QoL has graciously added support for auto applying Convenient Effects. For instance, if a player decides to cast Blur on themselves, the Blur effect will automatically be applied to their character. If a barbarian wants to Rage, then Midi will auto apply the Rage condition. 
+[Midi-QoL](https://foundryvtt.com/packages/midi-qol) can apply Convenient
+Effects for you. When an item or feature is used, Midi-QoL looks for a
+Convenient Effect with the same name and applies it to the targets, or to the
+user when the item targets itself. For example, casting Bless applies the Bless
+effect.
 
-Midi does this by checking the name of the feature that was used and checking to see if there is a matching Convenient Effect. If there is, it applies it to the targeted token or to the user if it has a target of "Self".
-
-To enable this behavior, you need to enable the "Auto apply item effects to targets" and the "Apply Convenient Effects" settings located in the Midi workflow configuration settings.
-
-![Midi Settings](./img/midi-settings.png)
+Midi-QoL controls this with its own settings. See the
+[Midi-QoL documentation](https://gitlab.com/tposney/midi-qol) for how to turn it
+on.
 
 ## Settings
 
@@ -244,7 +246,7 @@ If you don't use this module, some included effects will only partially work.
 
 [Midi-Qol](https://foundryvtt.com/packages/midi-qol) handles a vast amount of automation for various active effects. Specifically, it allows for granting auto advantage/disadvantage to effects as well as displaying prompts for optional uses of effects (like using your bardic inspiration on a saving throw).
 
-Midi-QoL has also explicitly integrated with Convenient Effects to allow users to auto apply the active effects from Convenient Effects when appropriate. See [Integrating with Midi-QoL](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrating-with-midi-qol) for more information.
+Midi-QoL has also explicitly integrated with Convenient Effects to allow users to auto apply the active effects from Convenient Effects when appropriate. See [Integrating with Midi-QoL](#integrating-with-midi-qol) for more information.
 
 ### Token Magic FX
 
