@@ -31,12 +31,21 @@ away. On any other system you fill it in to match how that system stores money.
 
 - Automatically generates currency when a token is dropped on the canvas
 - Roll new currency at any time from a button on the actor sheet
-- Decide which actors receive currency, and how likely they are to have any
+- Configure everything through one menu:
+  - The actor value that decides how much treasure is generated, such as the challenge rating
+  - The roll made to pick a result, and the roll made for each currency amount
+  - The currencies that get filled in and where they are stored on the actor
+- Choose which actors receive currency with required checks and any-of checks,
+  so you can require an NPC while accepting several creature types
+- Set a percent chance that no currency is generated at all
 - Works with any game system, with autocomplete for actor values
-- Comes set up with the DMG Individual Treasure tables by Challenge Rating on
-  dnd5e
-- Optionally reports the rolls and the resulting currency in a chat message to
-  GMs
+- Comes set up with the DMG Individual Treasure tables by Challenge Rating on dnd5e
+- Optionally reports the rolls and the resulting currency in a chat message to GMs
+
+Drop an actor onto the canvas, and its token gets currency from the treasure
+table:
+
+![Dropping an actor and seeing the currency it was given](./img/token-drop.gif)
 
 ## Configuring Treasure
 
@@ -49,15 +58,15 @@ Open **Configure Treasure Table** in the module settings. It has three tabs.
   is generated at all
 - **Roll Tables** - the tiers and rows that turn a roll into an amount
 
-![Configuration tab](./img/treasure-table-configuration.png)
+![The Configuration tab of the Treasure Table](./img/treasure-table-configuration.png)
 
 Filters are split into required checks, which an actor must all pass, and any-of
 checks, where one is enough. That lets you require an NPC while accepting
 several creature types.
 
-![Filters tab](./img/treasure-table-filters.png)
+![The Filters tab of the Treasure Table](./img/treasure-table-filters.png)
 
-![Roll Tables tab](./img/treasure-table-roll-tables.png)
+![The Roll Tables tab of the Treasure Table](./img/treasure-table-roll-tables.png)
 
 :::tip
 Anywhere you type an actor value, suggestions appear as you type. A value that
@@ -71,7 +80,7 @@ Every actor sheet has a **Generate Currency** control in its header for GMs. It
 ignores the filters, and replaces whatever currency the actor is carrying rather
 than adding to it, so you can roll until you are happy with the result.
 
-![Generate Currency control](./img/generate-currency.png)
+![The Generate Currency control in the actor sheet header menu](./img/generate-currency.png)
 
 ## Settings
 
@@ -83,7 +92,7 @@ than adding to it, so you can roll until you are happy with the result.
 The chat message goes to GMs only. It shows every roll that was made and what
 each one came to, then the currency the actor ended up with.
 
-![Chat message](./img/chat-message.png)
+![The chat message for generated currency](./img/chat-message.png)
 
 Currency is never generated for linked tokens, for actors with a player owner,
 or for anyone who is not a GM.

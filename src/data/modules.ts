@@ -10,7 +10,7 @@ import effectsPanelImg from '@site/docs/free-modules/effects-panel/img/effects-p
 import droppablesImg from '@site/docs/free-modules/droppables/img/droppables.gif';
 import notificationsImg from '@site/docs/free-modules/notifications/img/notifications.png';
 import chatPinsImg from '@site/docs/free-modules/chat-pins/img/chat-pins.png';
-import pocketChangeImg from '@site/docs/free-modules/pocket-change/img/generate-currency.png';
+import pocketChangeImg from '@site/docs/free-modules/pocket-change/img/token-drop.gif';
 import effectsToChatImg from '@site/docs/free-modules/effects-to-chat/img/showcase.png';
 import hiddenTokenEffectsImg from '@site/docs/free-modules/hidden-token-effects/img/player-view.png';
 import obviousSettingsImg from '@site/docs/free-modules/obvious-settings/img/showcase.png';
