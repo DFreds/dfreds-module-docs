@@ -4,6 +4,11 @@ authors: dfreds
 tags: [announcements]
 ---
 
+**Update (Dec 2026)**: This is an older announcement from January 2025 when
+premium modules first launched. I am back working full-time as a software
+engineer and continuing to maintain and expand all DFreds modules in my spare
+time. For current tiers and module info, check the Membership tab on Patreon.
+
 Hey all, I wanted to give an update on changes regarding my modules. 
 
 First, some context. At the start of January, I was affected by a layoff and am
