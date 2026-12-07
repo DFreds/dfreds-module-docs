@@ -23,12 +23,11 @@ system can create their own effects.
 
 ## Overview
 
-Convenient Effects collects toggleable active effects into their own sidebar
-directory, so applying or removing one is a click rather than a trip through an
-actor sheet. DND5e and SW5e ship with dozens of pre-built effects covering the
-common spells and conditions, and any system can define its own. The bundled
-effects are built to work with Midi-QoL, DAE, and Times Up, which handle
-automatic duration and condition tracking.
+Convenient Effects adds a sidebar directory of active effects. Select a token and
+click an effect to add or remove it. Dozens of effects for common spells and
+conditions are included for DND5e and SW5e, and you can create your own in any
+system. The included effects work with Midi-QoL, DAE, and Times Up, which track
+durations and conditions automatically.
 
 ## Features
 

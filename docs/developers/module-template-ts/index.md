@@ -21,12 +21,11 @@ A FoundryVTT module template that uses Typescript and Vite for development.
 ## Overview
 
 Module Template TS is a GitHub template repository for starting a Foundry module
-written in Typescript. It provides the build pipeline, type definitions,
-linting, and release workflow up front, so a new module does not have to set
-them up from scratch. Builds run through Vite, Foundry types come from an npm
+written in Typescript. The build, type definitions, linting, and release workflow
+are already set up. Builds run through Vite, Foundry types come from an npm
 package, and the module is symlinked into a Foundry data folder for development.
 
-This is a template rather than an installable module. Create a repository from
+This is a template, so it cannot be installed as a module. Create a repository from
 it on GitHub and run the rename script to get started.
 
 ## Features

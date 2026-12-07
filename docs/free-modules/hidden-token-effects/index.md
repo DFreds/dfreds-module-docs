@@ -20,10 +20,10 @@ A FoundryVTT module that hides effect icons on tokens.
 
 ## Overview
 
-Hidden Token Effects hides the effect icons drawn on a token from users who do
-not have sufficient ownership of the effect. A single setting sets the ownership
-level required to see them, so players see the icons on their own tokens but not
-on everyone else's. Overlay effects are always shown regardless.
+Hidden Token Effects hides the effect icons on a token from users who do not have
+enough ownership of the effect's actor or item. One setting controls the
+ownership level needed. By default, players see the icons on tokens they own and
+not on other tokens. Overlay effects are always shown.
 
 The Game Master sees every effect icon:
 

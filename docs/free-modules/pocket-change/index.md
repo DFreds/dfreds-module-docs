@@ -21,11 +21,11 @@ are dropped on the canvas.
 
 ## Overview
 
-Pocket Change rolls up money for an actor and writes it onto them, so your
-players have something to loot. A treasure table decides how much, and you edit
-that table yourself. On dnd5e it arrives filled in with the Individual Treasure
-tables by Challenge Rating from the Dungeon Master's Guide, so it works straight
-away. On any other system you fill it in to match how that system stores money.
+Pocket Change gives actors random currency, so your players have something to
+loot. The amount comes from a treasure table that you can edit. On dnd5e, the
+table is already filled in with the Individual Treasure tables by Challenge
+Rating from the Dungeon Master's Guide. On any other system, you fill it in to
+match how that system stores money.
 
 ## Features
 

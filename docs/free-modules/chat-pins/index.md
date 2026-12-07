@@ -21,9 +21,9 @@ A FoundryVTT module that allows pinning messages to the chat.
 ## Overview
 
 Chat Pins lets you right-click any chat message to pin it. Pinned messages
-collect in a separate Chat Pin Log, opened from the pin icon above the chat box,
-where you can manage them or jump back to the original message. Flushing the
-chat log leaves them intact.
+collect in a separate Chat Pins Log, opened with the pin button above the message
+box. From there you can unpin a message or jump to it in the chat log. Pinned
+messages stay when you flush the chat log.
 
 ![The Chat Pins Log next to the chat log](./img/chat-pins.png)
 

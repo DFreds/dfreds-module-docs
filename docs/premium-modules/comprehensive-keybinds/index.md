@@ -21,11 +21,10 @@ A FoundryVTT module that adds keybinds to standard Foundry actions.
 
 ## Overview
 
-Comprehensive Keybinds adds keyboard shortcuts for actions that Foundry only
-exposes through the interface: selecting scene controls, selecting the tools
-within them, and switching sidebar directories. It also binds toggling directory
-expansion, changing the message mode, and closing the most recent window. Every
-keybind is rebindable through Foundry's own controls configuration.
+Comprehensive Keybinds adds keyboard shortcuts for selecting scene controls and
+their tools, switching sidebar directories, expanding or collapsing the sidebar,
+changing the message mode, and closing windows. You can change every keybind in
+Foundry's Controls Configuration window.
 
 ![The module's keybindings in Controls Configuration](./img/keybindings.png)
 

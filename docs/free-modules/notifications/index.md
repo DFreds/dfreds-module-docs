@@ -20,12 +20,10 @@ A FoundryVTT module that replaces and expands on the default notifications.
 
 ## Overview
 
-Notifications replaces Foundry's notification system, rendering everything raised
-by Foundry or by another module with no changes needed on their part. It adds two
-things the core system does not have: **action buttons** that run something when
-clicked, and a **history** of the session's notifications in a sidebar directory,
-so one that appeared while you were looking elsewhere can still be read and acted
-on.
+Notifications replaces Foundry's notifications, including the ones sent by other
+modules. It adds **action buttons**, which run something when clicked, and a
+**history** of the session's notifications in a sidebar directory. If you miss a
+notification, you can still read it and use its buttons from the history.
 
 ## Features
 

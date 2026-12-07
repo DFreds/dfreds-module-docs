@@ -21,9 +21,8 @@ A FoundryVTT module that sends added and removed effects to the chat.
 ## Overview
 
 Effects to Chat posts a chat message whenever an effect is added to, removed
-from, or expires on an actor, so effect changes are visible without digging
-through actor sheets. Messages can include the effect's description, and who
-sees them is controlled by role.
+from, or expires on an actor. Messages can include the effect's description, and
+you choose the minimum role that can see them.
 
 ![Applying and removing effects posts chat messages](./img/effects-to-chat.gif)
 

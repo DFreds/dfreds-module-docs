@@ -21,10 +21,9 @@ A FoundryVTT module that allows configuring and editing of the status effects.
 
 ## Overview
 
-Status Effects gives you control over which status effects appear on the token
-HUD. A configuration sheet lets you create, edit, and drag-and-drop to reorder
-them, so you can add custom statuses for your own mechanics or cut the default
-set down to what your campaign actually uses.
+Status Effects lets you choose which status effects appear on the token HUD. Use
+the config sheet to create, edit, delete, and reorder them. You can add statuses
+for your own mechanics and remove the default ones your campaign does not use.
 
 ![Custom status effects in the token HUD](./img/status-effects.png)
 

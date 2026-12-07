@@ -20,12 +20,11 @@ A FoundryVTT module that allows you to drag and drop an entire folder of tokens 
 
 ## Overview
 
-Droppables extends what Foundry accepts on a drag and drop. A folder of actors
-or journal entries can be dropped onto the canvas to place all of its contents
-at once. A file dropped onto the canvas is uploaded and turned into a token,
-tile, sound, or note depending on the active layer. A file dropped onto a
-sidebar directory creates a document of that type with the file assigned, and an
-exported `.json` file dropped the same way is imported.
+Droppables lets you drag and drop more things into Foundry. Drop a folder of
+actors or journal entries onto the canvas to place everything in it. Drop a file
+onto the canvas to upload it and create a token, tile, sound, or note, depending
+on the active layer. Drop a file onto a sidebar directory to create a document
+that uses it, or drop an exported `.json` file there to import it.
 
 ## Features
 

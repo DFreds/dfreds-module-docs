@@ -21,11 +21,10 @@ A FoundryVTT module that adds user defined triggers and actions.
 
 ## Overview
 
-Triggers allows you to define events, conditions, and actions to help automate
-your game. You pick the event to watch for, add conditions that narrow down
-when it fires, and then list the actions to run. All triggers can be setup
-through the interface rather than written as macros, and anything that is not a
-predefined action can still run as a macro or script.
+Triggers lets you automate your game. Pick an event to watch for, add conditions
+that narrow down when the trigger runs, and list the actions to run. You can set
+up triggers without writing macros. For anything the built-in actions do not
+cover, a trigger can run a macro or script.
 
 ## Features
 

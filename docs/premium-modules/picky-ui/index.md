@@ -21,11 +21,11 @@ A FoundryVTT module that allows you to hide aspects of the UI of your game.
 
 ## Overview
 
-Picky UI controls which parts of the Foundry interface are shown. Config menus
-toggle individual HUD buttons, sidebar directories, and scene control tools,
-while separate settings turn off the chat notifications, player list, hotbar,
-and scene navigation. When every tool in a scene control section is disabled,
-the section itself is hidden.
+Picky UI lets you choose which parts of the Foundry interface are shown. Use the
+config menus to turn off HUD buttons, sidebar directories, and scene control
+tools. Use the settings to turn off the chat notifications, player list, hotbar,
+and scene navigation. A scene control section is hidden when all of its tools are
+turned off.
 
 Choices are per player and stored per game system, so a layout set up in one
 system does not carry into a world running another.

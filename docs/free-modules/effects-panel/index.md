@@ -21,11 +21,11 @@ A FoundryVTT module that adds a panel of active effects for the selected token.
 ## Overview
 
 The Effects Panel shows the active effects on the selected token in the top-right
-corner of the canvas, so you do not have to open a character sheet to see or
-manage them. Click an effect for its description, remaining duration, and
-expiration status, then click again to close it - only one is shown at a time.
-Double-click opens its configuration, and right-click enables, disables, or
-deletes it depending on your settings.
+corner of the canvas, so you can see and manage them without opening the
+character sheet. Click an effect to see its description, remaining duration, and
+expiration status, and click it again to close them. Only one effect is open at
+a time. Double-click an effect to open its configuration. Right-click it to
+enable, disable, or delete it, depending on your settings.
 
 ![The Effects Panel with the details of an effect open](./img/effects-panel.png)
 

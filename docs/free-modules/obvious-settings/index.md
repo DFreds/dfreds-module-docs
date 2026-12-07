@@ -20,10 +20,10 @@ A FoundryVTT module that makes the settings configuration more obvious in variou
 
 ## Overview
 
-Obvious Settings marks up Foundry's settings interface so each option's scope is
-clear at a glance: a globe icon for world settings that apply to everyone, and a
-user icon for client settings that are personal to each player. It also flags
-any setting that is no longer at its default and shows what that default was.
+Obvious Settings adds an icon to each setting in Foundry's settings window. A
+globe marks world settings, which apply to everyone. A user icon marks client
+settings, which are personal to each player. It also marks any setting that has
+been changed from its default and shows the default value.
 
 ![Scope icons, and a changed setting marked with its default](./img/showcase.png)
 

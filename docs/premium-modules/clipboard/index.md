@@ -21,11 +21,10 @@ A FoundryVTT module that adds a clipboard application to the game that keeps tra
 
 ## Overview
 
-Clipboard keeps a history of what you copy instead of only the most recent item.
-Each layer - tokens, tiles, walls, and the rest - gets its own clipboard button
-and its own history, and you can paste back any entry individually or all at
-once. The history persists across scenes, so you can copy from one and paste
-into another.
+Clipboard keeps a history of what you copy on the canvas. Each layer, such as
+tokens, tiles, or walls, has its own clipboard button and its own history. You
+can paste entries one at a time or all at once. The history is kept when you
+change scenes, so you can copy from one scene and paste into another.
 
 ## Features
 

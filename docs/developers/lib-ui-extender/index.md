@@ -20,14 +20,13 @@ A FoundryVTT module library that adds easy ways to extend the base Foundry UI.
 
 ## Overview
 
-Lib: UI Extender lets a module add HUD buttons, scene controls, scene control tools, sidebar
-directories, and settings buttons by registering them, rather than by wrapping
-core methods itself.
-Registrations all go through the library, so several modules can extend the same
-part of the interface without conflicting.
+Lib: UI Extender lets a module register HUD buttons, scene controls, scene
+control tools, sidebar directories, and settings buttons. The module does not
+have to wrap core methods, and several modules can extend the same part of the
+interface without conflicting.
 
-This is a library. Install it alongside a module that requires it; on its own it
-does nothing.
+This is a library. It does nothing on its own, so install it only if a module
+requires it.
 
 ## Features
 
