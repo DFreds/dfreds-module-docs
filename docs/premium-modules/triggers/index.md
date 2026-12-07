@@ -38,6 +38,7 @@ predefined action can still run as a macro or script.
 - Comes with pre-built trigger examples, including a set for D&D 5e
 - Includes an API for other modules to add their own events and actions
 - Events and actions built for D&D 5e, which show up only in a D&D 5e world
+- Adds a button to the Settings sidebar that opens the trigger list
 
 ## Quick Start
 
