@@ -17,51 +17,48 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that allows you to hide aspects of the UI of your game.
+A Foundry VTT module for hiding parts of the Foundry interface.
 
 ## Overview
 
 Picky UI lets you choose which parts of the Foundry interface are shown. Use the
-config menus to turn off HUD buttons, sidebar directories, and scene control
-tools. Use the settings to turn off the chat notifications, player list, hotbar,
-and scene navigation. A scene control section is hidden when all of its tools are
+config menus to hide HUD buttons, sidebar directories, and scene control tools.
+Use the settings to hide chat notifications, the player list, the hotbar, and
+scene navigation. A scene control section is hidden when all of its tools are
 turned off.
-
-Choices are per player and stored per game system, so a layout set up in one
-system does not carry into a world running another.
 
 ![Hiding sidebar directories with the Directories Configuration](./img/hide-directories.gif)
 
 ## Features
 
-- Toggle on and off any HUD elements on tokens, tiles, or drawings
-  - Seamlessly works with other modules that add new controls, including those using [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender)
-- Toggle on and off any sidebar directories (except Settings)
-- Toggle on and off any scene controls 
-  - Automatically hides entire sections when all contained tools are disabled
-  - Seamlessly works with other modules that add new controls, including those using [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender)
-- Toggle on and off the chat notifications, player list, hotbar, or scene navigation
+- Toggle HUD buttons on tokens, tiles, and drawings
+  - Works with other modules that add controls, including those using [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender)
+- Toggle sidebar directories (except Settings)
+- Toggle scene controls and tools
+  - Hides entire sections when all contained tools are disabled
+  - Works with other modules that add controls, including those using [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender)
+- Toggle chat notifications, the player list, the hotbar, and scene navigation
 
 ## Settings
 
-| Setting                       | Scope  | Default | Description                           |
-| ----------------------------- | ------ | ------- | ------------------------------------- |
-| **Enable Chat Notifications** | Client | Enabled | Whether chat notifications appear.    |
-| **Enable Player List**        | Client | Enabled | Whether the player list appears.      |
-| **Enable Hotbar**             | Client | Enabled | Whether the hotbar appears.           |
-| **Enable Scene Navigation**   | Client | Enabled | Whether the scene navigation appears. |
+| Setting                       | Scope  | Default | Description                       |
+| ----------------------------- | ------ | ------- | --------------------------------- |
+| **Enable Chat Notifications** | Client | Enabled | Show or hide chat notifications.  |
+| **Enable Player List**        | Client | Enabled | Show or hide the player list.     |
+| **Enable Hotbar**             | Client | Enabled | Show or hide the hotbar.          |
+| **Enable Scene Navigation**   | Client | Enabled | Show or hide scene navigation.    |
 
-Three further config menus sit alongside these, each opening its own dialog:
+Three additional config menus open dialogs for finer control:
 
-| Menu             | Description                                    |
-| ---------------- | ---------------------------------------------- |
-| **Directories**  | Configure which sidebar directories appear.    |
-| **HUD**          | Configure which HUD buttons appear.            |
+| Menu               | Description                                   |
+| ------------------ | --------------------------------------------- |
+| **Directories**    | Configure which sidebar directories appear.   |
+| **HUD**            | Configure which HUD buttons appear.           |
 | **Scene Controls** | Configure which scene control buttons appear. |
 
 :::info
-The three config menus store their choices per game system, so a layout you set
-up in one system will not carry over to a world running a different one.
+Choices in the three config menus are stored per player and per game system, so
+a layout set up in one system does not carry into a world running another.
 :::
 
 Configure the HUD on tokens, tiles, and drawings:
