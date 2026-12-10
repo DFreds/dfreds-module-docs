@@ -17,41 +17,41 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that adds keybinds to standard Foundry actions.
+A Foundry VTT module that adds keybindings for standard Foundry actions.
 
 ## Overview
 
 Comprehensive Keybinds adds keyboard shortcuts for selecting scene controls and
 their tools, switching sidebar directories, expanding or collapsing the sidebar,
-changing the message mode, and closing windows. You can change every keybind in
-Foundry's Controls Configuration window.
+changing the message mode, and closing windows. Every keybinding can be
+rebound in Foundry's Controls Configuration window.
 
 ![The module's keybindings in Controls Configuration](./img/keybindings.png)
 
 ## Features
 
-- Adds keybindings for the following actions:
+- Add keybindings for the following actions:
   - Control selection (tokens, lights, templates, etc.)
-    - Default keybinds are Ctrl + (1-9, 0, -, =)
+    - Default keybindings: `Ctrl+(1-9, 0, -, =)`
   - Tool selection (within tokens, selection, measure, etc.)
-    - Default keybinds are Ctrl + Shift + (1-9, 0, -, =)
+    - Default keybindings: `Ctrl+Shift+(1-9, 0, -, =)`
   - Directory selection (actors, items, scenes, etc.)
-    - Default keybinds are Shift + Alt + (1-9, 0, -, =)
+    - Default keybindings: `Shift+Alt+(1-9, 0, -, =)`
   - Toggling directory expansion
-    - Default keybind is Alt + Backspace
+    - Default keybinding: `Alt+Backspace`
   - Changing message mode (public, GM, blind, self, IC)
-    - Default keybinding is Ctrl + Alt + (Arrow keys, Numpad 0)
+    - Default keybindings: `Ctrl+Alt+(Arrow keys, Numpad 0)`
   - Closing the most recent active window only
-    - Default keybinding is Shift + Escape
+    - Default keybinding: `Shift+Escape`
   - Closing all open windows
-    - No default keybinding. Bind Close Active App to Escape and this to Shift + Escape to swap Foundry's default Escape behavior
+    - No default keybinding; bind **Close Active App** to `Escape` and this to `Shift+Escape` to swap Foundry's default `Escape` behavior
 
-Switch scene controls with Ctrl + a number, and the tools within them with
-Ctrl + Shift + a number:
+Switch scene controls with `Ctrl` + a number, and the tools within them with
+`Ctrl+Shift` + a number:
 
 ![Switching scene controls and tools with the keyboard](./img/scene-controls.gif)
 
-Switch sidebar directories with Shift + Alt + a number, and collapse or expand
-the sidebar with Alt + Backspace:
+Switch sidebar directories with `Shift+Alt` + a number, and collapse or expand
+the sidebar with `Alt+Backspace`:
 
 ![Switching sidebar directories with the keyboard](./img/directories.gif)
