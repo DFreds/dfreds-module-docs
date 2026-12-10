@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that allows you to drag and drop an entire folder of tokens or journal entries onto the canvas, upload files for tokens, tiles, sounds, or notes, and drop files directly onto sidebar directories to create the matching documents.
+A Foundry VTT module for dragging folders and local files onto the canvas and sidebar directories.
 
 ## Overview
 
@@ -28,15 +28,15 @@ that uses it, or drop an exported `.json` file there to import it.
 
 ## Features
 
-- Easily drop entire folders of actors onto the canvas in a stack, line, or randomly
-- Easily drop folders of notes onto the canvas
-- Drop a file onto the canvas to upload it and automatically create a document based on the active layer:
-  - **Token layer** - dropped images as new actors and tokens, prompting for the subtype
-  - **Tile layer** - dropped images or videos as tiles
-  - **Sound layer** - dropped audio files as ambient sounds
-  - **Notes layer** - dropped images, PDFs, videos, or text files as a journal entry pinned to the canvas
-- Drop images directly from browsers to automatically set the images for tokens, tiles, or notes
-- Drop a file onto a sidebar directory or an open compendium to upload it and automatically create a document of that type with the file assigned:
+- Drop entire folders of actors onto the canvas in a stack, line, or random layout
+- Drop folders of journal notes onto the canvas
+- Drop a file onto the canvas to upload it and create a document based on the active layer:
+  - **Token Layer** - dropped images as new actors and tokens, prompting for the subtype
+  - **Tiles Layer** - dropped images or videos as tiles
+  - **Sounds Layer** - dropped audio files as ambient sounds
+  - **Notes Layer** - dropped images, PDFs, videos, or text files as a journal entry pinned to the canvas
+- Drop images directly from browsers to set the images for tokens, tiles, or notes
+- Drop a file onto a sidebar directory or an open compendium to upload it and create a document of that type with the file assigned:
   - **Actors** and **Items** - dropped images, prompting for the subtype
   - **Scenes** - dropped images as the scene background
   - **Journal** - dropped images, PDFs, videos, or text files as journal entry pages
@@ -51,7 +51,7 @@ that uses it, or drop an exported `.json` file there to import it.
 | **Drop Style**                         | Client | Dialog   | How the contents of a dropped folder are arranged on the canvas.                                                                               |
 | **Enable Unlinked Actor Drop Handler** | Client | Disabled | Show a dialog asking how many tokens to drop when dropping an unlinked actor onto the canvas.                                                  |
 | **Enable Canvas Drag/Upload**          | Client | Enabled  | Allow dragging and uploading tokens, tiles, audio, and journal entries onto the canvas based on the active layer.                              |
-| **Enable Sidebar Drag/Upload**         | Client | Enabled  | Allow dropping files onto a sidebar directory to create a document of that type. Media is uploaded and assigned, `.json` exports are imported. |
+| **Enable Sidebar Drag/Upload**         | Client | Enabled  | Allow dropping files onto a sidebar directory to create a document of that type. Media is uploaded and assigned; `.json` exports are imported. |
 
 **Drop Style** accepts:
 
