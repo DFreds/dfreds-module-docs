@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that adds a panel of active effects for the selected token.
+A Foundry VTT module that adds a panel of active effects for the selected token.
 
 ## Overview
 
@@ -31,23 +31,14 @@ enable, disable, or delete it, depending on your settings.
 
 ## Features
 
-- View all effects (active, disabled, and passive) on your selected token in a
-  convenient panel
-- Click an effect to see its name, description, and remaining duration, and
-  click again to dismiss it
-- Double-click any effect to quickly access its configuration
-- Customize right-click behavior to enable, disable, or delete effects with a
-  single click
-- Configure visibility settings for different effect types and adjust panel
-  behavior to match your preferences
-- Effects with **Show Icon** set to **Always** are shown in the panel even
-  when passive effects are hidden
-- Pick individual effects to always show or always hide, so you can surface a
-  couple of important passives without turning on every passive. These choices
-  are per player, override the visibility settings, and are managed from the
-  toggle at the top of the panel
-- Use `{{token.<path>}}` in an effect or item description to show a value from
-  the token, such as `{{token.name}}`
+- View active, disabled, and passive effects for the selected token in a canvas panel
+- Click an effect to view its name, description, and remaining duration, and click again to close it
+- Double-click an effect to open its configuration
+- Customize right-click behavior to enable, disable, or delete effects
+- Configure visibility settings for each effect type and adjust icon size
+- Show effects with **Show Icon** set to **Always** even when passive effects are hidden
+- Pin individual effects to always show or always hide per player from the manage mode toggle, overriding category visibility settings
+- Use `{{token.<path>}}` in an effect or item description to show a value from the token, such as `{{token.name}}`
 
 Select a token, then click an effect to see its details:
 
@@ -91,7 +82,7 @@ the scene. A placeholder that does not match a property is left as written.
 
 | Setting                                          | Scope  | Default  | Description                                                                       |
 | ------------------------------------------------ | ------ | -------- | --------------------------------------------------------------------------------- |
-| **Show Disabled Effects**                        | Client | Enabled  | Show disabled effects in the panel with a grey tint.                              |
+| **Show Disabled Effects**                        | Client | Enabled  | Show disabled effects in the panel with a gray tint.                              |
 | **Show Passive Effects**                         | Client | Disabled | Show passive effects in the panel.                                                |
 | **Show Duration Overlays**                       | Client | Enabled  | Show an overlay icon over each effect indicating its duration.                    |
 | **Allow Right-Clicking on Item Effects**         | Client | Disabled | Allow the right-click behavior to run on effects provided by items.               |
@@ -120,12 +111,7 @@ Passive Effects** and **Show Disabled Effects**.
 
 ## Helpful Modules
 
-While not strictly required, the functionalities provided by these modules
-drastically improve the usage of the features in this module.
+These modules are optional, but they add useful features.
 
-- [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) by DFreds -
-Includes a ton of pre-configured effects for the DnD 5e system. It also adds a
-description box to the active effect config sheet which will be displayed on the
-effects panel.
-- [Times Up](https://foundryvtt.com/packages/times-up) by tim posney - Deletes
-effects when their time is up or after a certain number of rounds or turns
+- [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) by DFreds - Includes pre-built active effects for D&D 5e and SW5e.
+- [Times Up](https://foundryvtt.com/packages/times-up) by Tim Posney - Automatically deletes effects when their duration expires.
