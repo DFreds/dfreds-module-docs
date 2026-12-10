@@ -5,7 +5,7 @@ tags:
   - module
 ---
 
-# Hidden Token Effects 
+# Hidden Token Effects
 
 <img src="https://img.shields.io/badge/Free-00aa00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Any%20System-00aaaa?style=for-the-badge"/>
@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that hides effect icons on tokens.
+A Foundry VTT module that hides effect icons on tokens.
 
 ## Overview
 
@@ -38,11 +38,9 @@ appear:
 
 ## Features
 
-- Automatically hides any effect icons that do not originate from an actor or
-item the user owns
-- Easily configure when icons appear based on the level of ownership (limited,
-observer, owner)
-- Overlay icons always appear
+- Hide effect icons on tokens whose actor or item the user does not own
+- Configure the required ownership level (disabled, none, limited, observer, or owner)
+- Keep overlay icons visible regardless of ownership
 
 ## Settings
 
@@ -70,7 +68,6 @@ permission level.
 
 ## Recommended Modules
 
-- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - A
-  library that wraps core Foundry methods to make it easier for module
-  developers to add functionality. Note that if you for some reason don't want
-  to install this, a shim will be used instead.
+- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - Wraps
+  core Foundry methods safely across modules. A built-in shim is used if it is
+  not installed.
