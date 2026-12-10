@@ -4,11 +4,10 @@ sidebar_position: 1
 
 # Migration Guides
 
-When Foundry updates major versions, certain migrations may be unavoidable when
-continuing to use Lib: DFreds UI Extender.
+Major Foundry VTT updates sometimes require changes in modules using Lib: DFreds UI Extender.
 
 :::tip
-All up-to-date types are defined in the repository [here](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
+Current type definitions live in [types/uiExtender/index.d.ts](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
 :::
 
 ## New in UI Extender v2.7.0
@@ -141,15 +140,15 @@ Prefer these over `order` when the position depends on another directory.
 already been inserted, so the index you would need to pass changes depending on
 which other modules are enabled.
 
-## Version 13 to Version 14 - Starts with UI Extender v2.3.0
+## Foundry v13 to v14 - UI Extender v2.3.0
 
-Nothing was removed or changed that previously existed. However, there are new
-parameters available for both directories and scene control tools.
+Nothing was removed or changed. New optional parameters were added for
+directories and scene control tools:
 
 - `DirectoryInput.gmOnly`
-  - When true, the directory will only be rendered for GM users
+  - When `true`, renders the directory only for GM users
 - `SceneControlToolInput`
-  - Foundry v14 includes some additional parameters to control tools, indicated below
+  - Foundry v14 adds these optional tool parameters:
     - `interaction?: boolean;`
       - Indicates this tool allows interaction with placeables
     - `control?: boolean;`
@@ -157,18 +156,18 @@ parameters available for both directories and scene control tools.
     - `creation?: boolean;`
       - Indicates this tool allows placeables to be created
     - `createData?: object;`
-      - Provides the default creation data
+      - Provides default creation data
     - `shapeData?: object;`
-      - Provides the data of the shape the tool creates
+      - Provides data for the shape the tool creates
 
-## Version 12 to Version 13 - Starts with UI Extender v2.0.0
+## Foundry v12 to v13 - UI Extender v2.0.0
 
-The main change from Foundry version 12 to 13 is the change to scene control data.
+The main change from Foundry v12 to v13 is updated scene control data:
 
 - `SceneControlInput.name`
-  - `"token"` has been changed to `"tokens"`
-  - `"measure"` has been changed to `"templates"`
+  - `"token"` changed to `"tokens"`
+  - `"measure"` changed to `"templates"`
 - `SceneControlInput.position`
-  - This is no longer defined, and has been replaced with `SceneInputControl.tool.order`
+  - Removed; replaced with `SceneControlInput.tool.order`
 - `SceneControlInput.onClick`
-  - Changed to `onChange` which provides the event and active status of the control
+  - Changed to `onChange`, which receives the event and active status of the control

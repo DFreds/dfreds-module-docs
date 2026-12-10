@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module library that adds easy ways to extend the base Foundry UI.
+A Foundry VTT library for registering HUD buttons, scene controls, sidebar directories, and settings buttons.
 
 ## Overview
 
@@ -30,22 +30,22 @@ requires it.
 
 ## Features
 
-- Easily add new HUD controls to tokens, tiles, or drawings
-- Easily add new scene controls, each with its own set of tools
-- Easily add new scene control tools to any layer controls (token, tiles, drawings, walls, etc.)
-- Easily add new sidebar directories
-- Easily add a button to the Settings sidebar that opens your module's settings
-- Fully typed library included in repository for Typescript projects
+- Register HUD controls on tokens, tiles, and drawings
+- Register new scene controls with their own tool sets
+- Add scene control tools to existing layer controls (tokens, tiles, drawings, walls, etc.)
+- Register custom sidebar directories
+- Add buttons to the Settings sidebar to open module configuration windows
+- Includes TypeScript type definitions in the repository
 
 ## Settings
 
-| Menu             | Description                                                             |
-| ---------------- | ------------------------------------------------------------------------ |
-| **Registration** | View details of the HUD buttons, scene controls, directories, and settings buttons that modules have registered. |
+| Menu             | Description                                                                                                  |
+| ---------------- | ------------------------------------------------------------------------------------------------------------ |
+| **Registration** | View the HUD buttons, scene controls, directories, and settings buttons that modules have registered.        |
 
 :::info
-This menu is restricted to Game Masters. It is read-only and exists for
-debugging - nothing in it changes how the library behaves.
+This menu is restricted to GMs. It is read-only and exists for debugging -
+nothing in it changes how the library behaves.
 :::
 
 ![The Registration Config window](./img/registration.png)
@@ -73,19 +73,15 @@ Everything will be ready to render when the Foundry `setup` hook is complete.
 
 :::tip
 Check the [Migration Guides](./migration-guides) for details on updating a module
-between Foundry Versions.
+between Foundry versions.
 :::
 
 ## Hooks
 
-Lib: DFreds UI Extender provides a few hooks.
-
-- `uiExtender.init` - This is called once on Foundry's `init` hook. Register all of your controls here, using the provided instance of `uiExtender`. Registrations made after this hook are ignored.
-- `uiExtender.setup` - This is called once on Foundry's `setup` hook. At this point, all controls will be created and available when they render.
+- `uiExtender.init` - Called once on Foundry's `init` hook. Register all controls here using the provided `uiExtender` instance. Registrations made after this hook are ignored.
+- `uiExtender.setup` - Called once on Foundry's `setup` hook. All registered controls are created and ready when they render.
 
 ## API Methods
-
-Currently, these are the supported API methods:
 
 ### Register Scene Control
 
@@ -97,8 +93,8 @@ such as the Tokens or Walls controls. Under the hood, this uses the
 registerSceneControl(input: SceneControlInput)
 ```
 
-For the type information for `SceneControlInput`, look at the types defined in
-the repository [here](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
+See [types/uiExtender/index.d.ts](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts)
+for the full `SceneControlInput` type definition.
 
 - `before` and `after` place the scene control next to another one by name,
   such as `"walls"`. `before` takes precedence over `after`, which takes
@@ -151,8 +147,8 @@ hood, this uses the `getSceneControlButtons` hook.
 registerSceneControlTool(input: SceneControlToolInput)
 ```
 
-For the type information for `SceneControlToolInput`, look at the types defined in
-the repository [here](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
+See [types/uiExtender/index.d.ts](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts)
+for the full `SceneControlToolInput` type definition.
 
 An example:
 
@@ -170,10 +166,11 @@ export function mySampleModule() {
         order: 2,
         onChange: (event, active) => {
           console.log("onChange", event, active);
-          ui.notifications.info(`You clicked me! Active: ${active}`);
+          ui.notifications.info(`Button clicked. Active: ${active}`);
         },
       },
     });
+  });
 }
 ```
 
@@ -185,7 +182,7 @@ warning. Use `registerSceneControlTool` instead.
 
 ### Register HUD Button
 
-A HUD button is a button located on a specific item on the canvas when you right click. Under the hood, this uses the `render${type}HUD` hook.
+A HUD button appears on a canvas object when you right-click it. Under the hood, this uses the `render${type}HUD` hook.
 
 ![A token HUD button added by DFreds Status Effects](./img/hud-button.png)
 
@@ -193,8 +190,8 @@ A HUD button is a button located on a specific item on the canvas when you right
 registerHudButton(input: HudButtonInput)
 ```
 
-For the type information for `HudButtonInput`, look at the types defined in
-the repository [here](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
+See [types/uiExtender/index.d.ts](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts)
+for the full `HudButtonInput` type definition.
 
 Set `nativeDom: true` so the handlers get native DOM elements and events. Without
 it, the handlers get jQuery objects, which are deprecated and will be removed in
@@ -288,10 +285,10 @@ A sidebar directory is a button located on the sidebar.
 registerDirectory(input: DirectoryInput)
 ```
 
-For the type information for `DirectoryInput`, look at the types defined in
-the repository [here](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
+See [types/uiExtender/index.d.ts](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts)
+for the full `DirectoryInput` type definition.
 
-Some examples:
+An example:
 
 ```js
 const { AbstractSidebarTab } = foundry.applications.sidebar;
@@ -346,8 +343,8 @@ players enable and disable modules.
 registerSettingsButton(input: SettingsButtonInput)
 ```
 
-For the type information for `SettingsButtonInput`, look at the types defined in
-the repository [here](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts).
+See [types/uiExtender/index.d.ts](https://github.com/DFreds/lib-dfreds-ui-extender/blob/main/types/uiExtender/index.d.ts)
+for the full `SettingsButtonInput` type definition.
 
 An example:
 
@@ -374,7 +371,7 @@ export function mySampleModule() {
         moduleId: MODULE_ID,
         name: "My Module Settings", // can also be a localization key
         icon: "fa-solid fa-robot",
-        gmOnly: true, // optional - only show the button to Game Masters
+        gmOnly: true, // optional - only show the button to GMs
         applicationClass: MySettingsApplication,
     });
   })
@@ -384,13 +381,13 @@ export function mySampleModule() {
 The application is constructed with no arguments and rendered each time the
 button is clicked.
 
-## Handlebar Helpers
+## Handlebars Helpers
 
-A few handlebar helpers have also been registered to make common use cases easier.
+The library also registers three Handlebars helpers.
 
 ### Compare
 
-This will help in conditionally rendering some HTML depending on two values and the operator provided.
+Conditionally renders HTML based on two values and a comparison operator.
 
 Operators include:
 
@@ -406,9 +403,9 @@ Operators include:
 
 ```hbs
 {{#compare myDataString.length ">" "the string I want"}}
-    <p>myDataString is longer than the string I want!</p>
+    <p>myDataString is longer than the string I want.</p>
 {{else}}
-    <p>myDataString is equal to or shorter than the string I want!</p>
+    <p>myDataString is equal to or shorter than the string I want.</p>
 {{/compare}}
 ```
 
@@ -420,7 +417,7 @@ Operators include:
 
 ### Is GM
 
-This will help in conditionally rendering some HTML depending on if the user is a GM or not.
+Conditionally renders HTML depending on whether the current user is a GM.
 
 ```hbs
 {{#if (isGm)}}
@@ -433,7 +430,7 @@ This will help in conditionally rendering some HTML depending on if the user is 
 
 ### Strip HTML
 
-This will remove any HTML elements from a provided string.
+Removes HTML elements from a string.
 
 ```hbs
 <h4><a title="{{stripHtml myHtmlString}}">Some link</a></h4>
