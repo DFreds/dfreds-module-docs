@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module library that makes it easy to run and track migrations.
+A Foundry VTT library for running and tracking module data migrations.
 
 ## Overview
 
@@ -30,51 +30,49 @@ requires it.
 
 ## Features
 
-- Easily define migrations with a comprehensive API
-- Fully typed library included in repository for Typescript projects
+- Define and track versioned data migrations through a structured API
+- Includes TypeScript type definitions in the repository
 
 ## Usage
 
-To use this in your own module, you can do any of the following:
+To use the library in your module:
 
-- Use the `migrations.setup` hook (which fires based on Foundry's `setup` hook) and register your module and migrations on the provided instance of `migrations`
-- Use the `migrations.ready` hook (which fires based on Foundry's `ready` hook) to run your migrations
-- Use the `window.migrations` (accessible as just `migrations` in console and code) and register, add migrations, and run them wherever it makes sense. 
+- Use the `migrations.setup` hook (fired during Foundry's `setup` hook) to register your module and its migrations on the provided `migrations` instance
+- Use the `migrations.ready` hook (fired during Foundry's `ready` hook) to run your migrations
+- Or access `window.migrations` (available globally as `migrations`) to register and run migrations wherever needed
 
 :::info
-Everything will be ready to migrate when the Foundry `ready` hook is complete. However, you can run them whenever you want using the global `migrations` instance.
+Everything is ready to migrate once Foundry's `ready` hook completes, though you can run migrations earlier using the global `migrations` instance.
 :::
 
 :::warning
-You cannot register your module or any migrations in the Foundry `init` hook.
+You cannot register your module or any migrations during Foundry's `init` hook.
 :::
 
 ### General Guidelines
 
-- You MUST call the run migrations method yourself. This library makes no assumption as to when it makes sense for your module's migrations to execute.
-- It is safe to always run the migrations each time, as they will not be re-ran if they succeeded.
-- Each migration should be repeatable in case the user accidentally loses the data on which migrations were run. Generally, this just boils down to doing some if/else checks before running a migration.
-- If a migration unexpectedly fails, it will not be added to the list of migrations that ran. This means the next time the migrations would run, it will attempt to run that migration again.
-- If a migration fails, all subsequent migrations (based on date) will not run. This is to allow for certain assumptions in the data you're working with based on previous migrations.
+- Call the run method yourself. The library does not assume when your module's migrations should execute.
+- Calling run on every load is safe: migrations that have already succeeded are not re-run.
+- Make each migration idempotent in case migration tracking data is ever cleared, by checking existing state before modifying it.
+- If a migration fails, it is not marked as completed and will be retried on the next run.
+- If a migration fails, later migrations (ordered by date) are skipped so they do not run against an unexpected data shape.
 
 ## Hooks
 
-Lib: DFreds Migrations provides a few hooks.
-
-- `migrations.init` - This is called once on Foundry's `init` hook, right after the `migrations` instance is created. It receives the `migrations` instance. Do not register your module or migrations here; use `migrations.setup`.
-- `migrations.setup` - This is called once on Foundry's `setup` hook. It should be used to register your module and migrations using the provided instance of `migrations`.
-- `migrations.ready` - This is called once on Foundry's `ready` hook. At this point, migrations can be run (you must call this yourself).
-- `migrations.run` - This is called after each migration runs during `runAll`. It receives the migration and `true` if it succeeded or `false` if it failed. It is only called for the active GM, since migrations only run for them.
+- `migrations.init` - Called once on Foundry's `init` hook right after the `migrations` instance is created. Receives the `migrations` instance. Do not register modules or migrations here; use `migrations.setup`.
+- `migrations.setup` - Called once on Foundry's `setup` hook. Register your module and migrations using the provided `migrations` instance.
+- `migrations.ready` - Called once on Foundry's `ready` hook. Run your migrations here.
+- `migrations.run` - Called after each migration executes during `runAll`. Receives the migration and a boolean indicating whether it succeeded. Only runs on the active GM's client.
 
 ## API Methods
 
-Currently, these are the supported API methods: https://github.com/DFreds/lib-dfreds-migrations/blob/main/types/migrations/index.d.ts
+See the full API definitions in [types/migrations/index.d.ts](https://github.com/DFreds/lib-dfreds-migrations/blob/main/types/migrations/index.d.ts).
 
 ## Sample
 
-A sample setup can be found here: https://github.com/DFreds/lib-dfreds-migrations/blob/main/src/ts/sample.ts.
+See the sample setup in [src/ts/sample.ts](https://github.com/DFreds/lib-dfreds-migrations/blob/main/src/ts/sample.ts).
 
-For a more real-world example, you can view these two commits in the DFreds Convenient Effects repository that change to using the library from a built-in migration solution.
+For a real-world example, see how DFreds Convenient Effects switched from a custom migration setup to this library:
 
 - [Add migration types](https://github.com/DFreds/dfreds-convenient-effects/commit/ba184250de9ff732dde2dbff5c4d81f9de369faf)
 - [Use lib-dfreds-migrations](https://github.com/DFreds/dfreds-convenient-effects/commit/f3129913b2ec3db02393a8a1dd952e74ec59388f)
