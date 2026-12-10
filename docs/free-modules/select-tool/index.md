@@ -19,23 +19,23 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that adds a select tool to all layers.
+A Foundry VTT module that adds a select tool to all layers.
 
 ## Deprecated v14 and Beyond
 
-Note that this module is no longer needed for Foundry v14 and up, as it is included in the base application.
+This module is no longer needed in Foundry v14 and later, because multi-select across layers is now built into Foundry.
 
 ## Overview
 
 Select Tool adds a select tool to the layers that lack one. Foundry supports
 selecting multiple tokens, tiles, drawings, and walls on its own; this module
-extends the same behaviour to templates, lights, sounds, and notes, so items on
+extends the same behavior to templates, lights, sounds, and notes, so items on
 any layer can be selected, copied, and pasted the same way.
 
 ## Features
 
-- Adds a select tool to all layers, including templates, lights, sounds and notes
-- Copy and paste multiple items like any other layer
+- Add a select tool to all layers, including templates, lights, sounds, and notes
+- Copy and paste multiple items across those layers like any other layer
 
 ## Showcase
 
@@ -53,11 +53,9 @@ any layer can be selected, copied, and pasted the same way.
 
 ## Required Modules
 
-- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) - A library that makes it easy to add new UI elements to Foundry
+- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - Registers custom UI elements in Foundry.
 
 ## Helpful Modules
 
-- [DFreds Clipboard](https://www.patreon.com/dfreds/shop/dfreds-clipboard-v1-0-0-1159963) by DFreds - One of my premium FoundryVTT modules that adds a clipboard
-  application to the game that keeps track of the items you copied. It pairs
-  nicely with this module.
+- [DFreds Clipboard](../../premium-modules/clipboard) by DFreds - Tracks copied canvas objects in a searchable clipboard window.
 
