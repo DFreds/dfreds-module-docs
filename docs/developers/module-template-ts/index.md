@@ -9,19 +9,19 @@ tags:
 
 <img src="https://img.shields.io/badge/Free-00aa00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Any%20System-00aaaa?style=for-the-badge"/>
-<a target="_blank" href="https://github.com/DFreds/dfreds-module-template-ts"><img src="https://img.shields.io/badge/Use Template-2e2e2e?style=for-the-badge"/></a>
+<a target="_blank" href="https://github.com/DFreds/dfreds-module-template-ts"><img src="https://img.shields.io/badge/Use%20Template-2e2e2e?style=for-the-badge"/></a>
 <br />
 <a target="_blank" href="https://github.com/DFreds/dfreds-module-template-ts"><img src="https://img.shields.io/github/v/release/DFreds/dfreds-module-template-ts?style=for-the-badge&label=Version"/></a>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FDFreds%2Fdfreds-module-template-ts%2Freleases%2Flatest%2Fdownload%2Fmodule.json&query=%24.compatibility.verified&style=for-the-badge&logo=foundryvirtualtabletop&label=Foundry%20Version&color=%23fe6a1f"/>
 <br/>
 <br/>
 
-A FoundryVTT module template that uses Typescript and Vite for development.
+A Foundry VTT module template built with TypeScript and Vite.
 
 ## Overview
 
 Module Template TS is a GitHub template repository for starting a Foundry module
-written in Typescript. The build, type definitions, linting, and release workflow
+written in TypeScript. The build, type definitions, linting, and release workflow
 are already set up. Builds run through Vite, Foundry types come from an npm
 package, and the module is symlinked into a Foundry data folder for development.
 
@@ -30,87 +30,76 @@ it on GitHub and run the rename script to get started.
 
 ## Features
 
-- Full use of well-defined Foundry types from [@dfreds/foundry-types](https://www.npmjs.com/package/@dfreds/foundry-types), installed like any other dependency
-- Symlink integration, so you aren't directly messing with the foundry data folder
-- Use of [nvm](https://github.com/nvm-sh/nvm) and npm for node and package management
-- Use of [vite](https://vite.dev/) for building
-- Commands to pack compendiums from JSON in git and unpack edits made in Foundry back to JSON
+- Foundry type definitions from [@dfreds/foundry-types](https://www.npmjs.com/package/@dfreds/foundry-types), installed as a standard dependency
+- Symlink integration so source files stay outside the Foundry data folder
+- [nvm](https://github.com/nvm-sh/nvm) and npm for Node and package management
+- [Vite](https://vite.dev/) for builds and dev serving
+- Commands to pack compendiums from JSON in git and unpack Foundry edits back to JSON
 - Commands to build for production, staging, or development
-- Commands to configure and run different versions of FoundryVTT
-- Tools to automatically rename the name of the module and enforce code linting
-- Powerful GitHub actions that handle releases, (optionally) posting updates to
-a Discord channel, and optionally publishing the release to Foundry
+- Commands to configure and launch different versions of Foundry VTT
+- Scripts to rename the module and run ESLint and Prettier
+- GitHub Actions workflows for creating releases, optionally posting updates to Discord, and optionally publishing releases to Foundry
 
 ## Getting Started
 
-1. Use the template button on Github to create a new repo. Make sure that the "Repository name" is the same name as the identifier of your new module. This is important since the folder name NEEDS to match the identifier when the module is linked to Foundry
-    - Example:
-        - Owner: DFreds
-        - Repository name: `dfreds-new-cool-module`
-1. Clone the repo OUTSIDE of the Foundry data path
+1. Click **Use this template** on GitHub to create a new repository. Set the repository name to match your module ID, because the folder name must match the ID when linked to Foundry.
+   - Example:
+     - Owner: `DFreds`
+     - Repository name: `dfreds-new-module`
+1. Clone the repository outside the Foundry data path
 1. Copy `foundryconfig.example.json` to `foundryconfig.json`
-1. Within `foundryconfig.json`, update the `dataPath` and `fvtt` paths
-    - Example:
-        - ```json
-            {
-                "dataPath": "C:\\Users\\DFreds\\AppData\\Local\\FoundryVTT\\Data",
-                "fvtt": {
-                    "11": "C:\\src\\foundry-versions\\FoundryVTT-11.315",
-                    "12": "C:\\src\\foundry-versions\\FoundryVTT-12.331",
-                    "13": "C:\\src\\foundry-versions\\FoundryVTT-13.337"
-                }
-            }
-          ```
-1. If not already installed, download and install [nvm](https://github.com/nvm-sh/nvm).
-1. Run `nvm use` or `nvm install <version>` and `nvm use`
-    - Ensures a common node version is used regardless of user environment
-    - Note: On Windows, `nvm use` will not automatically use the .nvmrc file. Do `nvm use $(cat .nvmrc)` or `nvm use $(Get-Content .nvmrc)`
-1. Run `npm ci`
-    - Installs all dependencies according to the `package-lock.json`
-1. Run `npm run rename-module`
-    - Replaces all occurrences of `dfreds-module-template-ts`, `DFreds Module Template TS`, and the template description in the project with your desired module identifier, name, and description
-1. Run `npm run lint:fix`
-    - Fixes and formats all files (except types). Optional step to maintain consistent styling.
-1. Run `npm run stage`
-    - Builds the app into the `/dist` folder and keeps the lock file
-1. Run `npm run link`
-    - Symlinks the built `/dist` folder to your Foundry data path set in `foundryconfig.json`
+1. Update the `dataPath` and `fvtt` paths in `foundryconfig.json`:
+   ```json
+   {
+       "dataPath": "C:\\Users\\DFreds\\AppData\\Local\\FoundryVTT\\Data",
+       "fvtt": {
+           "13": "C:\\src\\foundry-versions\\FoundryVTT-13.351",
+           "14": "C:\\src\\foundry-versions\\FoundryVTT-14.370"
+       }
+   }
+   ```
+1. Install [nvm](https://github.com/nvm-sh/nvm) if it is not already installed
+1. Run `nvm use` (or `nvm install <version>` followed by `nvm use`)
+   - Keeps the Node version consistent across environments
+   - On Windows, `nvm use` does not read `.nvmrc` automatically; run `nvm use $(cat .nvmrc)` or `nvm use $(Get-Content .nvmrc)`
+1. Run `npm ci` to install dependencies from `package-lock.json`
+1. Run `npm run rename-module` to replace `dfreds-module-template-ts`, `DFreds Module Template TS`, and the template description with your module's values
+1. Run `npm run lint:fix` to format files and fix lint issues (optional)
+1. Run `npm run stage` to build into `/dist` while keeping the lock file
+1. Run `npm run link` to symlink `/dist` into the Foundry data path set in `foundryconfig.json`
 
 :::info
-Code from 3rd party dependencies is built into `vendor.mjs`. If the module has no
-3rd party dependencies, the build creates an empty `vendor.mjs` instead, so you
+Code from third-party dependencies is bundled into `vendor.mjs`. If the module has no
+third-party dependencies, the build creates an empty `vendor.mjs` instead, so you
 can leave it in `module.json`.
 :::
 
 ## Optional Build Steps
 
-The module template comes with a `publish.yml` workflow that can handle
-publishing release notes to a Discord channel and automatically uploading the
-release to Foundry.
+The module template includes a `publish.yml` workflow that posts release notes
+to a Discord channel and uploads the release to Foundry.
 
-If you **do not** wish to use this, simply delete the `publish.yml` file in
-`./.github/workflows`.
-
-You can also opt to use either one individually. Delete the corresponding one
-you don't want in the `publish.yml` file.
+If you do not want to use either step, delete `.github/workflows/publish.yml`.
+To use only one, remove the unused job from `publish.yml`.
 
 ### Publish to Discord
 
-If you want to use the publish to discord action, then be sure to add a
-repository secret called `DISCORD_WEBHOOK_URL` that points to your configured
-webhook. You should also update the content and release username if applicable.
-    - To point to role IDs, use `"<@&{role_id}>"` in the content.
+To use the Publish to Discord workflow, add a repository secret named
+`DISCORD_WEBHOOK_URL` pointing to your webhook, and update the message content
+and release username as needed.
+
+- To mention a Discord role, use `"<@&{role_id}>"` in the content.
 
 ### Publish to Foundry
 
-If you want to use the publish to foundry action, then be sure to add a
-repository secret called `PACKAGE_TOKEN`. This token can be found on the edit
-page of your module, and is different per module.
+To use the Publish to Foundry workflow, add a repository secret named
+`PACKAGE_TOKEN`. Find this token on your module's edit page on foundryvtt.com;
+each module has its own token.
 
 :::warning
-Unless you host the zip file yourself, you cannot use the publish to Foundry for
-premium modules. Meaning, if Foundry is the one hosting your content (i.e.
-https://r2.foundryvtt.com), you cannot use this.
+Unless you host the release zip yourself, you cannot use the Publish to Foundry
+workflow for premium modules hosted on Foundry's servers (such as
+`https://r2.foundryvtt.com`).
 :::
 
 ## Commands
@@ -130,20 +119,20 @@ on.
 
 ### `npm run dev`
 
-Runs the module in "development" mode, which allows you to debug typescript in
-the console.
+Runs the module in "development" mode, which lets you debug TypeScript in the
+console.
 
 ### `npm run watch`
 
-Runs the module in "development" mode and hot reloads the files on change.
+Runs the module in "development" mode and rebuilds files on change.
 
 :::info
-You still need to refresh Foundry to see the changes (Esc -> Reload)
+You still need to refresh Foundry to see the changes (Esc -> Reload).
 :::
 
 :::warning
-At the moment, any changes to files in the `static` folder needs a full re-run
-of this command. They will not be updated on save.
+Changes to files in the `static` folder require restarting `npm run watch`; they
+are not copied on save.
 :::
 
 ### `npm run hot`
@@ -154,26 +143,24 @@ already be running, and the module must have been built and linked once.
 
 Changes show up without rebuilding:
 
-- Style changes apply right away, without a reload.
+- Style changes apply right away, without a reload
 - Changes to `lang/en.json` and `.hbs` templates apply right away, and open
-  windows redraw.
-- TypeScript changes reload the page.
+  windows redraw
+- TypeScript changes reload the page
 
 ### `npm run foundry`
 
-Prompts you to start a node version of foundry that is configured in the
-`foundryconfig.json` file. If configured correctly, you should be able to run
-this command and go to `localhost:{configured-port}`. The configured port is
-usually localhost:30000, but could be different depending on if you changed it.
+Prompts you to start a Node version of Foundry configured in
+`foundryconfig.json`, then open `localhost:{configured-port}` (usually
+`localhost:30000`).
 
 ### `npm run lint:fix`
 
-Fixes any lint issues to reduce the diff in Git. It's recommended to run this
-periodically or before each commit. Alternatively, you could install extensions
-like ESLint, EditorConfig, Prettier, and Prettier ESLint in VSCode to do it on
-save.
+Fixes lint and formatting issues before committing. You can also install the
+ESLint, EditorConfig, Prettier, and Prettier ESLint extensions in VS Code to
+format on save.
 
-## Foundry types
+## Foundry Types
 
 Foundry's own types come from the
 [@dfreds/foundry-types](https://www.npmjs.com/package/@dfreds/foundry-types)
@@ -202,7 +189,7 @@ fixed for everyone.
 
 ## Static Files
 
-Assets, fonts, language files, templates, and the module.json can all exist in the `/static` folder in anyway you see fit. When built, any static files or folders will exist in `/dist` directly. Compendium packs do not go here. See [Compendium Packs](#compendium-packs).
+Assets, fonts, language files, templates, and `module.json` can be organized in `/static` in any way you see fit. When built, static files and folders are copied directly into `/dist`. Compendium packs do not go here; see [Compendium Packs](#compendium-packs).
 
 ## Compendium Packs
 
@@ -244,18 +231,17 @@ not lose changes made in Foundry.
 
 ## Updating Node
 
-After updating to a new node version, run `node -v > .nvmrc`.
+After updating to a new Node version, run `node -v > .nvmrc`.
 
 ## Releasing a New Module Version
 
-- Create a new tag with the format `major.minor.patch` or `vMajor.Minor.Patch`.
-  - Example: `1.0.0` or `v1.0.0`
-- Push the tag to origin
-- Once the workflow completes, go to the Releases and observe the new draft release corresponding to the version
-- Edit the draft release, make any desired changes, and then press Publish
+- Create a tag with the format `major.minor.patch` or `vMajor.Minor.Patch` (for example, `1.0.0` or `v1.0.0`)
+- Push the tag to `origin`
+- Once the release workflow finishes, open the new draft release under **Releases**
+- Edit the draft release notes and click **Publish**
 
 ## References
 
-- https://foundryvtt.com/article/module-development/
-- https://foundryvtt.wiki/en/development/guides/vite
-- https://bringingfire.com/blog/intro-to-foundry-module-development
+- [Foundry VTT Module Development Guide](https://foundryvtt.com/article/module-development/)
+- [Foundry VTT Community Wiki: Vite](https://foundryvtt.wiki/en/development/guides/vite)
+- [Intro to Foundry Module Development](https://bringingfire.com/blog/intro-to-foundry-module-development)
