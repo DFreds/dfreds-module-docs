@@ -17,7 +17,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that adds user defined triggers and actions.
+A Foundry VTT module that adds user-defined triggers and actions.
 
 ## Overview
 
@@ -69,8 +69,7 @@ If you are a developer or want to learn how to use the API, check out the
 
 ## Helpful Modules
 
-While not strictly required, the functionalities provided by these modules
-drastically improve the usage of this module.
+These modules are optional, but they add useful features.
 
 - [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender)
   by DFreds - Adds a **Configure Triggers** button to the Settings sidebar so

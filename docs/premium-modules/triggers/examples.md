@@ -8,15 +8,15 @@ The module ships with ready made triggers in sets. **Load Examples** at the
 bottom of the configuration window asks which sets you want and adds them to
 your world.
 
-| Set     | What is in it                                                                |
-| ------- | ---------------------------------------------------------------------------- |
-| Basic   | One idea each, and the place to start                                        |
-| Complex | Several steps at once, showing what triggers can be built up to              |
-| D&D 5e  | Built on the D&D 5e events and actions, and only offered in a D&D 5e world   |
+| Set     | What is in it                                                                   |
+| ------- | ------------------------------------------------------------------------------- |
+| Basic   | Single-purpose triggers covering each event and action                          |
+| Complex | Multi-step triggers showing chaining, flags, and advanced filters               |
+| D&D 5e  | Triggers using D&D 5e events and actions, only offered in a D&D 5e world        |
 
-Basic and Complex are ticked to begin with. The D&D 5e set is there to tick as
-well when you are playing D&D 5e, and is not offered at all in another system,
-because its triggers are built on events that only exist there.
+Basic and Complex are selected by default. The D&D 5e set is also offered when
+you are playing D&D 5e, and hidden in other systems because its triggers use
+D&D 5e events.
 
 They arrive switched off so you can turn them on one at a time. Loading a set
 again refreshes it in place rather than making duplicates, and leaves your own
@@ -70,7 +70,7 @@ These cover one idea each, and between them they touch every event and action.
 | Basic 23: Put new arrivals into the fight      | A token dropped onto the scene during combat joins the encounter and rolls initiative on its own.                        |
 | Basic 24: Tidy up when combat ends             | Deletes a named effect from each combatant once the encounter is over.                                                   |
 | Basic 25: Only one specific creature           | Shows how to limit a trigger to a named actor or token.                                                                  |
-| Basic 26: Occasional random flavour            | Posts a message on a percentage chance rather than every time.                                                           |
+| Basic 26: Occasional random flavor             | Posts a message on a percentage chance rather than every time.                                                           |
 | Basic 27: Roll some dice when a fight starts   | Posts a real roll to chat, with a formula that can read from the creature it is about.                                   |
 | Basic 28: Run your own code                    | The same trigger with both a script action and a macro action, to compare the two.                                       |
 | Basic 29: See what an event gives you          | Writes everything the event carries to the browser console. The first thing to reach for when a trigger misbehaves.      |
@@ -107,7 +107,7 @@ deliberately misbehaving so you can see what goes wrong and why.
 ## D&D 5e Examples
 
 These are built on the D&D 5e events and actions, so they are only offered when
-you are playing D&D 5e. Tick D&D 5e when you load examples to add them.
+you are playing D&D 5e. Select D&D 5e when you load examples to add them.
 
 | Trigger                                                      | What it does                                                                                        |
 | ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |

@@ -229,7 +229,7 @@ Hooks.on("dfreds-triggers.setup", (api) => {
 | `summarize`    | Optional. How the trigger list describes the event once it has been set up.          |
 | `isAvailable`  | Optional. Return `false` to hide the event, for one that depends on the system in use. |
 
-`contextKeys` is what the editor lists under **What This Event Gives You**, so it
+`contextKeys` is what the editor lists under **Event Data**, so it
 should match what your context actually fills in. A name listed there but never
 set reads as a promise the event does not keep.
 
@@ -316,7 +316,7 @@ api.registerEvent({
 ### Describing a Configured Event
 
 The trigger list shows an event's label with its chosen options listed
-underneath. That reads badly when an option is the subject of the label — "Chat
+underneath. That reads badly when an option is the subject of the label - "Chat
 message contains a phrase" over a bare "fireball" says neither half on its own.
 Add `summarize` to write that line yourself, and the options are not listed
 separately:

@@ -5,8 +5,8 @@ sidebar_position: 1
 # User Guide
 
 Triggers are created and edited from **Configure Triggers** in the module
-settings. Each one is built on three tabs: the event to watch for, the filters
-that narrow it down, and the actions to run.
+settings. Each one is built across four tabs: Event, Filters, Actions, and
+Advanced.
 
 ![The Triggers window](./img/triggers-config.png)
 
@@ -72,17 +72,17 @@ of them fails, the rest are skipped, which is covered under
 
 ![The Actions tab](./img/trigger-config-actions.png)
 
-| Group            | Actions                                                                                                                                              |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Effects          | Apply effect, remove effect, toggle status                                                                                                           |
-| Documents        | Add an item or effect, remove an item or effect, change a property, adjust a number, delete the document, set a flag                                 |
-| Chat             | Send chat message, roll on a table, roll a formula                                                                                                   |
-| Combat           | Create a combat encounter, start combat, end combat, add or remove from combat, advance to the next turn, advance to the next round, roll initiative |
-| Audio and Visual | Play a sound, show a notification, pan to the token, hide or reveal the token, set the token's light, show an image, start or stop a playlist        |
-| Flow             | Wait, enable or disable another trigger, run another trigger, target the token, advance world time, pause the game                                   |
-| Advanced         | Run a macro, run a script                                                                                                                            |
-| Debug            | Show what the event gives you                                                                                                                        |
-| D&D 5e           | See [Events and Actions for Your System](#events-and-actions-for-your-system) |
+| Group            | Actions                                                                                                                                      |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Effects          | Apply effect, remove effect, toggle status                                                                                                   |
+| Documents        | Add item or effect, remove item or effect, change property, adjust number, delete document, set flag                                         |
+| Chat             | Send chat message, roll on table, roll formula                                                                                               |
+| Combat           | Create combat, start combat, end combat, add or remove from combat, next turn, next round, roll initiative                                   |
+| Audio and Visual | Play sound, show notification, pan to token, hide or reveal token, set token light, show image, start or stop playlist                       |
+| Flow             | Wait, enable or disable trigger, run another trigger, target token, advance world time, pause game                                           |
+| Advanced         | Run macro, run script                                                                                                                        |
+| Debug            | Log event data                                                                                                                               |
+| D&D 5e           | See [Events and Actions for Your System](#events-and-actions-for-your-system)                                                                |
 
 Each action card shows what that action does under its title.
 
@@ -91,23 +91,23 @@ On**, which points that one action at a fixed document instead. Chat messages
 and notifications accept `{{actor.name}}` style substitution using any of the
 names listed on the Event tab.
 
-**Change a property** and **adjust a number** can both roll dice. Type `2d6` to
+**Change property** and **Adjust number** can both roll dice. Type `2d6` to
 write a rolled amount, or `-1d4` to take one away. Anything starting with `@` is
 read from the target, such as `-@system.details.level`, and the two can be mixed
 in one value. Your game system's short forms, such as `@abilities.str.mod`, work
 too.
 
-The five actions that happen on a player's own screen - play a sound, show a
-notification, pan to the token, show an image, and target the token - also pick
-an audience. Note that a gamemaster owns every actor, so **Owners** reaches them
-on everyone's turn. **Player Owners** is the one that leaves them out.
+The five actions that happen on a player's own screen - play sound, show
+notification, pan to token, show image, and target token - also pick an
+audience. Note that a GM owns every actor, so **Owners of the target** reaches
+GMs on everyone's turn. **Player owners (excluding GMs)** leaves them out.
 
 ### Sharing One List of Actions
 
-**Run another trigger** runs a second trigger's on whatever set the first one
-off. Its event, its conditions, and its on or off switch are all skipped, so a
-trigger written only to be run this way can be left switched off and still do
-its job.
+**Run another trigger** runs a second trigger's actions on whatever set the
+first one off. Its event, its conditions, and its enabled switch are all
+skipped, so a trigger written only to be run this way can be left disabled and
+still do its job.
 
 This is how several triggers share one list of actions: put the actions in a
 trigger of their own, point each of the others at it, and editing that one list
@@ -115,17 +115,17 @@ changes what all of them do.
 
 ### Finding Out What Went Wrong
 
-**Show what the event gives you** writes every name the event carries, and the
-value it holds, to the browser console. Add it to a trigger, set the trigger
-off, and open the console (F12 or Ctrl+Shift+I or Cmd+Shift+I) to see the
-provided values. It is the easiest way to work out why a condition or a message
-is not reading what you expected.
+**Log event data** writes every name the event carries, and the value it holds,
+to the browser console. Add it to a trigger, set the trigger off, and open the
+console (F12, Ctrl+Shift+I, or Cmd+Shift+I) to see the provided values. It is
+the easiest way to work out why a condition or a message is not reading what you
+expected.
 
 ### What a Macro or Script Receives
 
-**Run a macro** and **run a script** both get the trigger context handed to
-them: a macro as named arguments, a script as variables already in scope. You
-never have to unpack anything.
+**Run macro** and **Run script** both get the trigger context handed to them: a
+macro as named arguments, a script as variables already in scope. You never have
+to unpack anything.
 
 | Name                  | What it is                                                               |
 | --------------------- | ------------------------------------------------------------------------ |
@@ -178,7 +178,7 @@ would for any actor event.
 | Actor finishes a rest        | A rest is finished and everything it restores has been applied                    |
 | Actor rolls a death save     | A death saving throw has been rolled and the result marked on the actor           |
 | Actor stops concentrating    | An actor stops concentrating on a spell, for any reason                           |
-| Actor uses something         | An item is used, a spell is cast, or any other action posts a card to chat        |
+| Actor uses an item or activity | An item is used, a spell is cast, or any other activity posts a card to chat |
 | Actor rolls an attack        | An attack is rolled, with the option to fire only on a critical hit or miss       |
 | Actor rolls a check or save  | An ability check, skill check, tool check, saving throw, or initiative is rolled  |
 
@@ -195,7 +195,7 @@ actor off.
 
 :::info
 A natural one on a death save costs two failures rather than one, which is how
-it is recognised. An actor who already had two failures marked cannot go past
+it is recognized. An actor who already had two failures marked cannot go past
 three, so a natural one there looks the same as an ordinary failure. That save
 is a death, so match on **the third failure** to catch it.
 :::
@@ -204,8 +204,8 @@ is a death, so match on **the third failure** to catch it.
 trigger can act on which one it was. It can be narrowed to the spell running out
 on its own, or to something ending it early.
 
-**Actor uses something** can be narrowed to a kind of use, such as only saves or
-only attacks, and to a kind of item, such as only spells.
+**Actor uses an item or activity** can be narrowed to an activity type, such as
+only saves or only attacks, and to an item type, such as only spells.
 
 **Actor rolls a check or save** covers ability checks, skill checks, tool checks,
 saving throws and initiative, and can be narrowed to one of those, or to a
@@ -218,7 +218,7 @@ condition or a chat message can use it:
 | Event                       | What is in `changed`                                                     |
 | --------------------------- | ------------------------------------------------------------------------ |
 | Actor finishes a rest       | `restType`                                                               |
-| Actor uses something        | `activityType`. The item used is available as `item`                    |
+| Actor uses an item or activity | `activityType`. The item used is available as `item`                 |
 | Actor rolls an attack       | `total`, `critical`, `fumble`                                            |
 | Actor rolls a check or save | `kind`, `ability`, `skill`, `tool`, `total`, `critical`, `fumble`        |
 
@@ -241,27 +241,27 @@ together as ended early.
 
 ### D&D 5e Actions
 
-| Action               | What it does                                                                        |
-| -------------------- | ----------------------------------------------------------------------------------- |
-| Apply damage         | Deals damage, taking resistance, immunity and temporary hit points into account      |
-| Apply healing        | Restores hit points, or grants temporary hit points                                  |
-| Take a rest          | Puts an actor through a short or long rest, or asks the player to take one          |
-| Roll a check or save | Rolls a check, save, death save, or concentration save and posts the result to chat  |
-| Use an item          | Uses an item, casts a spell, or takes a feature                                      |
-| Change exhaustion    | Raises or lowers exhaustion, keeping the condition on the sheet in step              |
-| Stop concentrating   | Ends concentration, and with it whatever the actor was holding                    |
+| Action             | What it does                                                                       |
+| ------------------ | ---------------------------------------------------------------------------------- |
+| Apply damage       | Deals damage, taking resistance, immunity, and temporary hit points into account   |
+| Apply healing      | Restores hit points, or grants temporary hit points                                |
+| Take rest          | Rests an actor right away, or prompts the player to take a rest                    |
+| Roll check or save | Rolls a check, save, death save, or concentration save and posts the result to chat |
+| Use item           | Uses an item, casts a spell, or activates a feature                                |
+| Change exhaustion  | Raises or lowers exhaustion, keeping the condition on the sheet in step            |
+| Stop concentrating | Ends concentration, and with it whatever the actor was holding                     |
 
-**Apply damage** and **apply healing** are worth using instead of **adjust a
+**Apply damage** and **Apply healing** are worth using instead of **Adjust
 number** on hit points. Writing hit points directly skips resistance, immunity,
-damage thresholds and temporary hit points, while these two go through the
+damage thresholds, and temporary hit points, while these two go through the
 system and get all of it right. Both accept dice, so `2d6` rolls, and both
 accept `{{changed.total}}` to reuse an amount from the event.
 
-**Use an item** either points at one exact item or names one. A named item is
+**Use item** either points at one exact item or names one. A named item is
 looked up on whichever actor the trigger is acting on, so a single trigger
 covers every monster that has a Multiattack.
 
-**Take a rest** can rest the actor right away or ask the player. Resting right
+**Take rest** can rest the actor right away or ask the player. Resting right
 away recovers anything that comes back on that rest, but spends no hit dice,
 because nobody is there to choose how many. Asking the player posts the
 system's own rest card; they click it to open the normal rest window and spend
@@ -290,7 +290,7 @@ this on load if the world has triggers configured.
 Actions run one at a time, from the top of the list down, and each one finishes
 before the next starts. If an action fails, the trigger stops there and the
 actions below it do not run. This is by design, as an action further down the
-list can count on one above it having executing successfully. A script that
+list can count on one above it having executed successfully. A script that
 cannot find what it is looking for, or an action pointed at something that has
 since been deleted, will end the run.
 
@@ -319,7 +319,7 @@ See [Examples](./examples) for what each one does.
 
 ## Sharing Triggers
 
-**Export** at the bottom of the configuration window writes every trigger in the
+**Export** in the configuration window's header menu writes every trigger in the
 world to a file. **Import** reads one back and asks how it should arrive:
 
 - **Add** keeps the triggers you already have and puts the imported ones after
