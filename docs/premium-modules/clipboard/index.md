@@ -17,7 +17,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that adds a clipboard application to the game that keeps track of the items you copied.
+A Foundry VTT module that adds a clipboard history window for objects copied on the canvas.
 
 ## Overview
 
@@ -28,19 +28,19 @@ change scenes, so you can copy from one scene and paste into another.
 
 ## Features
 
-- Adds a clipboard button to each layer (tokens, tiles, walls, etc.) that opens a convenient clipboard interface
-- Maintains a history of copied items for each layer, making it easy to paste previously copied items individually or all at once
-- Remembers copied items between scenes, so you can copy from one scene and paste into another
-- Customize how many items are stored in the clipboard history through module settings
+- Add a clipboard button to each canvas layer (tokens, tiles, walls, etc.)
+- Keep a per-layer history of copied items so you can paste entries individually or all at once
+- Preserve clipboard history across scenes to copy from one scene and paste into another
+- Configure how many entries are stored in the clipboard history
 
 ## Showcase
 
 Open the clipboard from the clipboard button in the layer's tools. Each copy
-with Ctrl + C adds an entry, and objects copied together share one entry:
+with `Ctrl+C` adds an entry, and objects copied together share one entry:
 
 ![Copying tokens into the clipboard history](./img/copy-tokens.gif)
 
-Right-click an older entry and choose **Copy**, then paste it with Ctrl + V:
+Right-click an older entry and choose **Copy**, then paste it with `Ctrl+V`:
 
 ![Pasting an older entry from the clipboard history](./img/paste-from-history.gif)
 
@@ -64,11 +64,10 @@ You can toggle the clipboard application with `Ctrl+Shift+C` by default.
 
 ## Required Modules
 
-- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - A library that makes it easy to add new UI elements to Foundry
+- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - Registers custom UI elements in Foundry.
 
 ## Recommended Modules
 
-- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - A
-  library that wraps core Foundry methods to make it easier for module
-  developers to add functionality. Note that if you for some reason don't want
-  to install this, a shim will be used instead.
+- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - Wraps
+  core Foundry methods safely across modules. A built-in shim is used if it is
+  not installed.
