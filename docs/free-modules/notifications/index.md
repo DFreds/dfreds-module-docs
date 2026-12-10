@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that replaces and expands on the default notifications.
+A Foundry VTT module that replaces and extends Foundry's default notifications.
 
 ## Overview
 
@@ -102,7 +102,7 @@ notifications.notify("An informational message", "info");
 :::tip
 You do not have to use the API to raise a notification. Calling
 `ui.notifications.info("Hello")` works exactly the same, because this module
-replaces the core notifier. The API mainly exists to give Typescript projects
+replaces the core notifier. The API mainly exists to give TypeScript projects
 the correct types for the added options.
 :::
 
@@ -166,7 +166,7 @@ dismisses itself shortly after reaching 100%.
 const progress = notifications.info("Importing data", { progress: true });
 
 progress.update({ pct: 0.5, message: "Halfway there" });
-progress.update({ pct: 1, message: "Done!" });
+progress.update({ pct: 1, message: "Done" });
 ```
 
 ### Managing Notifications
@@ -195,11 +195,10 @@ itself.
 
 ## Required Modules
 
-- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - A library that makes it easy to add new UI elements to Foundry
+- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - Registers custom UI elements in Foundry.
 
 ## Recommended Modules
 
-- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - A
-  library that wraps core Foundry methods to make it easier for module
-  developers to add functionality. Note that if you for some reason don't want
-  to install this, a shim will be used instead.
+- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - Wraps
+  core Foundry methods safely across modules. A built-in shim is used if it is
+  not installed.
