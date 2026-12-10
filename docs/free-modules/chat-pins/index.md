@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that allows pinning messages to the chat.
+A Foundry VTT module for pinning messages in the chat log.
 
 ## Overview
 
@@ -29,10 +29,10 @@ messages stay when you flush the chat log.
 
 ## Features
 
-- Easily pin or unpin any message by right-clicking it
-- View an entirely separate chat log of all the pinned messages by pressing the button above the message box
-- Jump to the location of the pin in the main chat log by right-clicking it in the pinned chat log
-- When flushing the entire chat log, all pinned messages will remain
+- Pin or unpin any message by right-clicking it
+- View pinned messages in a separate Chat Pins Log opened from the button above the message box
+- Jump to a pinned message in the main chat log by right-clicking it in the Chat Pins Log
+- Keep pinned messages intact when flushing the chat log
 
 Right-click a message and choose **Pin Message**:
 
@@ -60,10 +60,9 @@ requests are routed through a connected GM - see below.
 
 ## Recommended Modules
 
-- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - A
-  library that wraps core Foundry methods to make it easier for module
-  developers to add functionality. Note that if you for some reason don't want
-  to install this, a shim will be used instead.
+- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - Wraps
+  core Foundry methods safely across modules. A built-in shim is used if it is
+  not installed.
 
 - [socketlib](https://foundryvtt.com/packages/socketlib) by Farling -
   Allows any user with the required role to pin any message, by routing the
