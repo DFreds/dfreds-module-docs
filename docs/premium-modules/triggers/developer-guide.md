@@ -37,11 +37,10 @@ match. That makes it useful for a button or a macro that should do the same
 thing a trigger does.
 
 :::info
-`runTrigger` only does anything on the active gamemaster's client, the one that
-runs every other trigger. Call it from a world script that every client runs and
-the trigger still runs once, on that client. Call it as a player and nothing
-happens, because the actions behind a trigger write to the world with
-gamemaster permissions.
+`runTrigger` only runs on the active GM's client, the same one that runs every
+other trigger. Call it from a world script that every client runs and the
+trigger still runs once, on that client. Calling it as a player does nothing,
+because trigger actions write to the world with GM permissions.
 :::
 
 Called from inside a trigger, from a script action for instance, `runTrigger`
@@ -53,7 +52,7 @@ is refused and says so in the console.
 
 An action is something a trigger can do. Register it on the
 `dfreds-triggers.setup` hook and it appears in the action picker alongside the
-built in ones.
+built-in ones.
 
 ```js
 Hooks.on("dfreds-triggers.setup", (api) => {
@@ -87,12 +86,12 @@ Hooks.on("dfreds-triggers.setup", (api) => {
 
 | Property      | Description                                                                                  |
 | ------------- | -------------------------------------------------------------------------------------------- |
-| `id`          | Unique within the action registry. Namespace it with your module id.                         |
-| `label`       | A localization key, shown in the action picker.                                              |
-| `description` | A localization key for one sentence saying what the action does, shown under its title.      |
+| `id`          | Unique within the action registry. Namespace it with your module ID.                         |
+| `label`       | Localization key shown in the action picker.                                                 |
+| `description` | Localization key for a short description shown under the action's title.                     |
 | `group`       | One of `effects`, `documents`, `chat`, `combat`, `audioVisual`, `flow`, `advanced`, `debug`, `dnd5e`. |
-| `icon`        | A Font Awesome class.                                                                        |
-| `runsOn`      | `gm` to run once on the gamemaster, `client` to forward it to players.                       |
+| `icon`        | Font Awesome icon class.                                                                     |
+| `runsOn`      | `gm` to run once on the GM client, or `client` to forward to players.                        |
 | `schema`      | Builds the action's form. Must return fresh field instances on every call.                   |
 | `summarize`   | What this copy of the action is set to do, shown on its chip in the trigger list.            |
 | `execute`     | Does the work, with `config` holding whatever the user entered.                              |
@@ -158,18 +157,17 @@ api.registerAction({
 ```
 
 :::warning
-Client actions cross the socket, so their context is rebuilt from uuids on the
+Client actions cross the socket, so their context is rebuilt from UUIDs on the
 receiving end. `actor`, `token`, `item`, `effect`, `combat`, `combatant`,
-`region` and `scene` all survive that trip. `changed` and `previous` do too. A
+`region`, and `scene` all survive that trip. `changed` and `previous` do too. A
 document the receiving client cannot see is empty there, so an action that must
 read one should be a `gm` action instead.
 :::
 
 :::info
-Only an action marked `runsOn: "client"` can be asked to run across the socket,
-and only when a gamemaster is the one asking. An action marked `runsOn: "gm"`
-runs on the gamemaster's own client and nowhere else, so it can safely do things
-a player is not allowed to do.
+Only an action marked `runsOn: "client"` can be forwarded across the socket,
+and only when a GM requests it. An action marked `runsOn: "gm"` runs on the
+active GM's client and nowhere else, so it can safely perform GM-only updates.
 :::
 
 ## Registering Events
@@ -215,7 +213,7 @@ Hooks.on("dfreds-triggers.setup", (api) => {
 
 | Property       | Description                                                                          |
 | -------------- | ------------------------------------------------------------------------------------ |
-| `id`           | Unique within the event registry. Namespace it with your module id.                  |
+| `id`           | Unique within the event registry. Namespace it with your module ID.                  |
 | `label`        | A localization key, shown in the event picker.                                       |
 | `hint`         | A localization key saying exactly when the event fires.                              |
 | `group`        | A localization key used to group events in the picker.                               |
@@ -237,7 +235,7 @@ set reads as a promise the event does not keep.
 Foundry hooks fire on every connected client, and `dispatch` does nothing on the
 clients that do not run triggers. Your hook still built a context to hand it,
 though, so start the hook with `if (!game.user.isActiveGM) return;` and that work
-never happens on a player's client. The built in events all do this.
+never happens on a player's client. The built-in events all do this.
 :::
 
 ### The Event Context
@@ -248,7 +246,7 @@ knows about and leave the rest.
 
 | Key        | Description                                                                 |
 | ---------- | --------------------------------------------------------------------------- |
-| `event`    | The id of the event producing the context.                                  |
+| `event`    | The ID of the event producing the context.                                  |
 | `document` | What the event is about. Filters and conditions resolve against this.       |
 | `user`     | The user whose action caused the event.                                     |
 | `actor`    | Makes `{{actor.name}}` and paths like `actor.type` resolve.                 |
@@ -376,8 +374,8 @@ Triggers ships its own D&D 5e events and actions built exactly this way, under
 the `dnd5e` group. They are worth reading as a worked example if you are adding
 your own, particularly for how they get at a player's rolls: most `dnd5e.*`
 hooks fire only on the client that acted, so an event built on one would never
-reach the gamemaster. Reading the chat message the system posts instead works
-for everyone, because documents are broadcast to every client.
+reach the GM. Reading the chat message the system posts instead works for
+everyone, because documents are broadcast to every client.
 :::
 
 ## Hooks
@@ -391,20 +389,14 @@ Triggers provides the following hooks:
 
 ## Sample
 
-Here is a fully built sample (written in Typescript) showcasing some of the
-types of events and actions that can be registered.
+Here is a complete TypeScript example registering custom events and actions:
 
 ```typescript
 /**
- * A worked example of a module adding its own events and actions.
+ * Example of a module registering its own events and actions.
  *
- * This runs only in development builds, from `module.ts`. It is here so the
- * registration API is exercised by something real on every dev run, and so
- * there is a complete file to point other module authors at.
- *
- * Everything below is what a separate module would write. The only difference
- * is that a real module would use its own id and localization keys rather than
- * the literal strings used here for readability.
+ * A real module would use its own ID and localization keys rather than
+ * literal strings.
  */
 
 const SAMPLE_MODULE_ID = "sample-module";

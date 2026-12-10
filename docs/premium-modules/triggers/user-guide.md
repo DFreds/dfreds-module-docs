@@ -139,8 +139,8 @@ to unpack anything.
 | `user`                | The user whose action set the trigger off.                               |
 | `changed`, `previous` | The update data, and the values from before it. `{}` when not an update. |
 | `statusId`            | The status involved, for status events.                                  |
-| `event`               | The id of the event that fired.                                          |
-| `trigger`             | The trigger itself, including its name and id.                           |
+| `event`               | The ID of the event that fired.                                          |
+| `trigger`             | The trigger itself, including its name and ID.                           |
 | `speaker`             | A speaker object, ready to hand to `ChatMessage.create`.                 |
 | `depth`               | How many triggers deep this one is. Counted for you.                     |
 
@@ -150,9 +150,9 @@ given event fills in.
 
 :::warning
 `token` is the token as drawn on the canvas, not its document. Triggers run on
-the gamemaster's client, so `token` is `null` whenever that gamemaster is not
-looking at the scene the token is on. In plain terms, a script that works while
-you watch a fight will stop working the moment you switch scenes. Read data off
+the GM's client, so `token` is `null` whenever that GM is not looking at the
+scene the token is on. In plain terms, a script that works while you watch a
+fight will stop working the moment you switch scenes. Read data off
 `tokenDocument`, which is there for any actor with a token placed on a scene no
 matter which scene is open, and keep `token` for things that only make sense on
 screen.
@@ -208,7 +208,7 @@ on its own, or to something ending it early.
 only saves or only attacks, and to an item type, such as only spells.
 
 **Actor rolls a check or save** covers ability checks, skill checks, tool checks,
-saving throws and initiative, and can be narrowed to one of those, or to a
+saving throws, and initiative, and can be narrowed to one of those, or to a
 single ability or skill. Death saves and concentration saves are left to the
 events that are about those, which say far more about what happened.
 
@@ -277,14 +277,14 @@ is skipped, and everything you set up comes back when you return to D&D 5e.
 ## Execution
 
 Foundry hooks fire on every connected client, but triggers only run on the
-gamemaster's, which is what stops a trigger firing once per connected player.
-Notifications and sounds are then passed along to the players who should get
-them. Macros and scripts run with gamemaster permissions, and scripts need the
-Use Script Macros permission.
+active GM's client, which stops a trigger from firing once per connected player.
+Notifications and sounds are then forwarded to the players who should receive
+them. Macros and scripts run with GM permissions, and scripts require the Use
+Script Macros permission.
 
 :::warning
-Triggers do not fire when no gamemaster is logged in. The module warns you about
-this on load if the world has triggers configured.
+Triggers do not fire when no GM is logged in. The module warns you about this on
+load if the world has triggers configured.
 :::
 
 Actions run one at a time, from the top of the list down, and each one finishes
@@ -327,7 +327,7 @@ world to a file. **Import** reads one back and asks how it should arrive:
 - **Replace All** deletes every trigger in the world first.
 
 Either way, an imported trigger takes the place of one you already have with the
-same id. That is what lets you export a set of triggers, change them elsewhere,
+same ID. That is what lets you export a set of triggers, change them elsewhere,
 and import them again to update them rather than end up with two of each.
 
 ## Logging
@@ -355,5 +355,5 @@ Alongside them is one config menu:
 If you have [Lib: DFreds UI
 Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) installed,
 **Configure Triggers** also appears as a button in the Settings sidebar, under
-the **Module Settings** heading. It opens the same window, and only Game
-Masters can see it.
+the **Module Settings** heading. It opens the same window, and only GMs can see
+it.

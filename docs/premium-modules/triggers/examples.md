@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Examples
 
-The module ships with ready made triggers in sets. **Load Examples** at the
+The module ships with ready-made triggers in sets. **Load Examples** at the
 bottom of the configuration window asks which sets you want and adds them to
 your world.
 
@@ -36,8 +36,8 @@ that is waiting on you is switched off until you fill it in.
 
 Some also assume the data layout of a particular game system. Hit points at
 `system.attributes.hp.value` and actor types of `character` and `npc` are true of
-dnd5e and pf2e, but not of every system. If an example never fires, the property
-path is the first thing to check.
+`dnd5e` and `pf2e`, but not of every system. If an example never fires, the
+property path is the first thing to check.
 
 ## Basic Examples
 
@@ -64,7 +64,7 @@ These cover one idea each, and between them they touch every event and action.
 | Basic 17: Greet a player when they arrive      | Posts a greeting when someone connects, and can show them an image.                                                      |
 | Basic 18: A monster dies dramatically          | Chains a sound, a pause, an announcement, a loot roll, and hiding the corpse.                                            |
 | Basic 19: Tell a player it is their turn       | Notifies the players who own the creature and pans their camera to it.                                                   |
-| Basic 20: End of turn upkeep                   | Fires at the end of a creature's turn, where end of turn saves or damage over time belong.                               |
+| Basic 20: End of turn upkeep                   | Fires at the end of a creature's turn, where end-of-turn saves or damage over time belong.                               |
 | Basic 21: Something at the top of every round  | Posts a message each time the round changes.                                                                             |
 | Basic 22: Turn another trigger on when combat starts | Switches a second trigger on when a fight begins, so it only runs where it belongs.                                |
 | Basic 23: Put new arrivals into the fight      | A token dropped onto the scene during combat joins the encounter and rolls initiative on its own.                        |
@@ -126,7 +126,7 @@ you are playing D&D 5e. Select D&D 5e when you load examples to add them.
 | DnD5e 13: Roll perception for everyone when combat starts    | Rolls Perception for every character when combat starts.                                            |
 | DnD5e 14: A lair action every round                          | Uses a monster's Lair Action feature at the top of every round, by name.                            |
 
-## Where to Go Next
+## Next Steps
 
 Read the notes on any example you turn on. They explain what it is showing, what
 you might change, and the traps around it. Once one behaves the way you want,

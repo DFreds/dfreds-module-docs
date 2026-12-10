@@ -37,7 +37,7 @@ cover, a trigger can run a macro or script.
 - Comes with pre-built trigger examples, including a set for D&D 5e
 - Includes an API for other modules to add their own events and actions
 - Events and actions built for D&D 5e, which show up only in a D&D 5e world
-- Adds a button to the Settings sidebar that opens the trigger list
+- Adds a button to the Settings sidebar that opens the trigger list when [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) is installed
 
 ## Quick Start
 
@@ -55,17 +55,14 @@ For example, turn on the trigger that announces a pause, then pause the game:
 
 ## Advanced Usage
 
-If you are a regular user, see the [User Guide](./user-guide) for more details
-on all the features provided, and [Examples](./examples) for the triggers that
-come with the module.
+See the [User Guide](./user-guide) for full usage details, and [Examples](./examples) for the bundled triggers.
 
-If you are a developer or want to learn how to use the API, check out the
-[Developer Guide](./developer-guide).
+For macro and module API documentation, see the [Developer Guide](./developer-guide).
 
 ## Required Modules
 
 - [Lib: DFreds Migrations](https://foundryvtt.com/packages/lib-dfreds-migrations)
-  by DFreds - A library that makes it easy to handle data migrations
+  by DFreds - Runs and tracks data migrations.
 
 ## Helpful Modules
 
