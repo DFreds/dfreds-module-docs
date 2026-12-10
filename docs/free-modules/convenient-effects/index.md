@@ -16,73 +16,66 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that allows creation of easy-to-use toggleable active effects.
+A Foundry VTT module for creating and toggling active effects from a sidebar directory.
 
-Currently, the DND5e and SW5e systems come with pre-created effects, but any
-system can create their own effects.
+Pre-built effects are included for D&D 5e and SW5e, and you can create custom effects in any system.
 
 ## Overview
 
 Convenient Effects adds a sidebar directory of active effects. Select a token and
-click an effect to add or remove it. Dozens of effects for common spells and
-conditions are included for DND5e and SW5e, and you can create your own in any
-system. The included effects work with Midi-QoL, DAE, and Times Up, which track
+click an effect to add or remove it. Pre-built effects for common spells and
+conditions are included for D&D 5e and SW5e, and you can create your own in any
+system. The included effects work with Midi-QOL, DAE, and Times Up to track
 durations and conditions automatically.
 
 ## Features
 
-- Adds a new application as a sidebar directory
-- Provides a repository to create and share easy-to-use toggleable active effects
-- Includes dozens of pre-built effects for the DND5e and SW5e systems
-- First-class support for popular modules, such as Midi-QoL, Times Up, DAE, and Token Magic FX
-- Keybindings to open the app in the sidebar or in its own window
-- Extensive API for use in macros
+- Add a sidebar directory for toggleable active effects
+- Create, edit, organize, and share custom active effects
+- Use pre-built effect sets for D&D 5e and SW5e
+- Integrate with Midi-QOL, Times Up, DAE, and Token Magic FX
+- Open the directory in the sidebar or as a floating window via keybindings
+- Control effects from macros and modules through the public API
 
 ## Quick Start
 
-1. Open the application with the button on the sidebar directory
+1. Open the Convenient Effects tab in the sidebar
 1. Select a token and click an effect to toggle it on or off
 
 ![Toggling effects on a token from the Convenient Effects app](./img/apply-effects.gif)
 
 ## Advanced Usage
 
-If you are a regular user, see the [User Guide](./user-guide) for more details
-on all the features provided.
+See the [User Guide](./user-guide) for full usage details and settings.
 
-If you are a developer or want to learn how to write macros using the API, check
-out the [Developer Guide](./developer-guide).
+For macro examples and module integration, see the [Developer Guide](./developer-guide).
 
 ## Required Modules
 
-- [socketlib](https://foundryvtt.com/packages/socketlib) by Farling - A
-  library that makes it easy to do difficult things with sockets
-- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - A library that makes it easy to add new UI elements to Foundry
-- [Lib: DFreds Migrations](https://foundryvtt.com/packages/lib-dfreds-migrations) by DFreds - A library that makes it easy to handle data migrations
+- [socketlib](https://foundryvtt.com/packages/socketlib) by Farling - Handles socket communication between players and the GM.
+- [Lib: DFreds UI Extender](https://foundryvtt.com/packages/lib-dfreds-ui-extender) by DFreds - Registers custom UI elements in Foundry.
+- [Lib: DFreds Migrations](https://foundryvtt.com/packages/lib-dfreds-migrations) by DFreds - Runs and tracks data migrations.
 
 ## Recommended Modules
 
-- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - A
-  library that wraps core Foundry methods to make it easier for module
-  developers to add functionality. Note that if you for some reason don't want
-  to install this, a shim will be used instead.
+- [libWrapper](https://foundryvtt.com/packages/lib-wrapper) by ruipin - Wraps
+  core Foundry methods safely across modules. A built-in shim is used if it is
+  not installed.
 
 ## Helpful Modules
 
-While not strictly required, the functionalities provided by these modules
-drastically improve the usage of the various effects included in this module.
+These modules are optional, but they add useful features.
 
-- [Times Up](https://foundryvtt.com/packages/times-up) by tim posney - Deletes
-effects when their time is up or after a certain number of rounds or turns
-- [DAE](https://foundryvtt.com/packages/dae) by tim posney - With midi-qol,
-handles various additional expiration effects such as after 1 attack or when an
-enemy is attacked
-- [Midi-QOL](https://foundryvtt.com/packages/midi-qol) by tim posney - Handles a
-vast amount of automation relating to advantage and disadvantage
+- [Times Up](https://foundryvtt.com/packages/times-up) by Tim Posney - Expires
+  effects automatically when their duration runs out.
+- [DAE](https://foundryvtt.com/packages/dae) by Tim Posney - Adds extra
+  expiration triggers (such as after one attack) and actor data references in
+  effect values.
+- [Midi-QOL](https://foundryvtt.com/packages/midi-qol) by Tim Posney - Automates
+  advantage, disadvantage, and applying matching Convenient Effects when items
+  or spells are used.
 - [Token Magic FX](https://foundryvtt.com/packages/tokenmagic) by SecretFire -
-Certain effects and spells can have an effect applied, and this module allows
-active effects to do that. Note that this requires DAE active as well.
-- [DFreds Triggers](../../premium-modules/triggers) by DFreds - Runs actions on
-its own when something happens in your world. With both modules active, three
-extra actions appear under Effects in its action picker, which add, remove, and
-toggle a convenient effect by name.
+  Adds visual effects to tokens when active effects are applied. Requires DAE.
+- [DFreds Triggers](../../premium-modules/triggers) by DFreds - Runs actions
+  when events happen in your world. With both modules active, adds actions under
+  Effects to add, remove, and toggle a Convenient Effect by name.
