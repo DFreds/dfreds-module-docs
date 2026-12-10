@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that makes the settings configuration more obvious in various ways.
+A Foundry VTT module that shows setting scope and non-default values in Foundry's settings window.
 
 ## Overview
 
@@ -29,8 +29,8 @@ been changed from its default and shows the default value.
 
 ## Features
 
-- Displays what settings are client based or world based
-- Shows when a setting is not set to its default value
+- Display whether each setting is client-scoped or world-scoped
+- Highlight settings that differ from their default value and show the default
 
 After a setting is changed and saved, it is marked the next time the settings
 window opens:
