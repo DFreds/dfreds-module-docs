@@ -16,7 +16,7 @@ tags:
 <br/>
 <br/>
 
-A FoundryVTT module that sends added and removed effects to the chat.
+A Foundry VTT module that posts added and removed active effects to chat.
 
 ## Overview
 
@@ -28,13 +28,12 @@ you choose the minimum role that can see them.
 
 ## Features
 
-- Sends chat messages when an effect is added, removed, or expires
-- Configure if messages should be sent on add and remove, on add only, or on remove only
-- Configure if the effect description should be shown or not
-- Control the minimum role that can see the messages
-- Optionally send the messages to the owners of the affected actor, regardless of role
-- Aura effects from Chris's Premades are not sent to chat, since they are added
-  and removed as tokens move
+- Post chat messages when an effect is added, removed, or expires
+- Choose whether messages are sent on add and remove, on add only, or on remove only
+- Choose whether to include the effect description
+- Set the minimum role that can see effect messages
+- Optionally send effect messages to the owners of the affected actor regardless of role
+- Skip aura effects from Chris's Premades, which are added and removed as tokens move
 
 ![Chat messages for effects that were applied and removed](./img/showcase.png)
 
