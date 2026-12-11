@@ -55,7 +55,7 @@ Alongside it is one config menu:
 
 | Menu               | Description                                        |
 | ------------------ | -------------------------------------------------- |
-| **Status Effects** | Configure the status effects that are available.   |
+| **Status Effects** | Configure the status effects available on the token HUD. |
 
 **Status Effects** also appears as a button in the Settings sidebar, under the
 **Module Settings** heading. It opens the same window, and only GMs can see it.
@@ -64,7 +64,7 @@ Configure your status effects:
 
 ![The Status Effects config window](./img/config.png)
 
-Click **Add New Status Effect** to create your own:
+Click **Add Status Effect** to create your own:
 
 ![Adding a new status effect](./img/add-status-effect.gif)
 
