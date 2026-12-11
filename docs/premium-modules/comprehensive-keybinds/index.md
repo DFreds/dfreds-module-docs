@@ -39,7 +39,7 @@ rebound in Foundry's Controls Configuration window.
     - Default keybindings: `Shift+Alt+(1-9, 0, -, =)`
   - Toggling directory expansion
     - Default keybinding: `Alt+Backspace`
-  - Changing message mode (public, GM, blind, self, IC)
+  - Changing message mode (public, GM, blind, self, in character)
     - Default keybindings: `Ctrl+Alt+(Arrow keys, Numpad 0)`
   - Closing the most recent active window only
     - Default keybinding: `Shift+Escape`
