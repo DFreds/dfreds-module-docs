@@ -46,12 +46,12 @@ that uses it, or drop an exported `.json` file there to import it.
 
 ## Settings
 
-| Setting                                | Scope  | Default  | Description                                                                                                                                    |
-| -------------------------------------- | ------ | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Drop Style**                         | Client | Dialog   | How the contents of a dropped folder are arranged on the canvas.                                                                               |
-| **Enable Unlinked Actor Drop Handler** | Client | Disabled | Show a dialog asking how many tokens to drop when dropping an unlinked actor onto the canvas.                                                  |
-| **Enable Canvas Drag/Upload**          | Client | Enabled  | Allow dragging and uploading tokens, tiles, audio, and journal entries onto the canvas based on the active layer.                              |
-| **Enable Sidebar Drag/Upload**         | Client | Enabled  | Allow dropping files onto a sidebar directory to create a document of that type. Media is uploaded and assigned; `.json` exports are imported. |
+| Setting                             | Scope  | Default  | Description                                                                                                                                    |
+| ----------------------------------- | ------ | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Drop Style**                      | Client | Dialog   | How the contents of a dropped folder are arranged on the canvas.                                                                               |
+| **Prompt for Unlinked Actor Count** | Client | Disabled | Show a dialog asking how many tokens to place when dropping an unlinked actor onto the canvas.                                                 |
+| **Enable Canvas Drag and Upload**   | Client | Enabled  | Allow dragging and uploading tokens, tiles, audio, and journal entries onto the canvas based on the active layer.                              |
+| **Enable Sidebar Drag and Upload**  | Client | Enabled  | Allow dropping files onto a sidebar directory to create a document of that type. Media is uploaded and assigned; `.json` exports are imported. |
 
 **Drop Style** accepts:
 
@@ -63,7 +63,7 @@ that uses it, or drop an exported `.json` file there to import it.
 
 :::tip
 Hold **Shift** while dropping an unlinked actor to show the
-**Enable Unlinked Actor Drop Handler** dialog, even when the setting is off.
+**Prompt for Unlinked Actor Count** dialog, even when the setting is off.
 :::
 
 ## Examples
