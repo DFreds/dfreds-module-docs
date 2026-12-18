@@ -38,6 +38,11 @@ window opens:
 
 ![Changing a setting and seeing it marked](./img/change-setting.gif)
 
+When **Show Hidden Settings** is enabled, settings registered with `config: false`
+appear as read-only entries at the bottom of each category:
+
+![Hidden settings shown as read-only entries in the settings window](./img/hidden-settings.png)
+
 ## Settings
 
 | Setting                         | Scope  | Default  | Description                                                                                                                |
