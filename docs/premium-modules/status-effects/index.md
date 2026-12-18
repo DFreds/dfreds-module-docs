@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
 tags:
   - premium
   - module
@@ -30,6 +30,7 @@ for your own mechanics and remove the default ones your campaign does not use.
 ## Features
 
 - Add a status effects button to the token HUD
+- Show effect names next to icons in the token HUD, or switch to icons only
 - Click an effect in the token HUD to toggle it, or right-click to toggle it as an overlay
 - Create, edit, duplicate, delete, and drag to reorder status effects from a config sheet
 - Drag and drop effects onto the config sheet from items, actors, or Convenient Effects
@@ -47,9 +48,10 @@ toggle it, or right-click it to toggle it as an overlay:
 
 ## Settings
 
-| Setting                         | Scope | Default  | Description                                       |
-| ------------------------------- | ----- | -------- | ------------------------------------------------- |
-| **Hide Default Status Effects** | World | Disabled | Hide the default token HUD status effects button. |
+| Setting                         | Scope  | Default         | Description                                                                          |
+| ------------------------------- | ------ | --------------- | ------------------------------------------------------------------------------------ |
+| **Hide Default Status Effects** | World  | Disabled        | Hide the default token HUD status effects button.                                    |
+| **Token HUD Style**             | Client | Icons and Names | Choose how status effects are shown in the token HUD: Icons Only or Icons and Names. |
 
 Alongside it is one config menu:
 
