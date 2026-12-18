@@ -31,6 +31,7 @@ been changed from its default and shows the default value.
 
 - Display whether each setting is client-scoped or world-scoped
 - Highlight settings that differ from their default value and show the default
+- Optionally display hidden settings (`config: false`) as read-only entries in the settings window
 
 After a setting is changed and saved, it is marked the next time the settings
 window opens:
@@ -39,9 +40,10 @@ window opens:
 
 ## Settings
 
-| Setting                         | Scope  | Default | Description                                                                                                     |
-| ------------------------------- | ------ | ------- | --------------------------------------------------------------------------------------------------------------- |
-| **Show Non-Default Indicators** | Client | Enabled | Mark settings that are not set to their default value with an indicator, and show the default value below them. |
+| Setting                         | Scope  | Default  | Description                                                                                                                |
+| ------------------------------- | ------ | -------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Show Non-Default Indicators** | Client | Enabled  | Mark settings that are not set to their default value with an indicator, and show the default value below them.            |
+| **Show Hidden Settings**        | Client | Disabled | Show hidden settings (registered with `config` set to `false`) as read-only entries at the bottom of each settings tab.    |
 
 :::info
 The world/client scope icons described above are always shown and are not
