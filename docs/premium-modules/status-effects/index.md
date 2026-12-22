@@ -32,13 +32,13 @@ for your own mechanics and remove the default ones your campaign does not use.
 - Add a status effects button to the token HUD
 - Show effect names next to icons in the token HUD, or switch to icons only
 - Click an effect in the token HUD to toggle it, or right-click to toggle it as an overlay
-- Create, edit, duplicate, delete, and drag to reorder status effects from a config sheet
+- Create, edit, duplicate, unlink, delete, and drag to reorder status effects from a config sheet
 - Drag and drop effects onto the config sheet from items, actors, or Convenient Effects
 - Import and export status effects as JSON from the config sheet
 - Optionally show effect descriptions in the config sheet
 - Optionally hide the default status effects HUD button
 - Open the config sheet from a button in the Settings sidebar
-- Toggle effects added from Convenient Effects through Convenient Effects
+- Keep effects dragged from Convenient Effects linked so edits and toggling stay in sync
 - Control status effects from macros and modules through the public API
 
 Click the status effects button in the token HUD, then click an effect to
@@ -85,4 +85,4 @@ Click **Add Status Effect** to create your own:
 
 These modules are optional, but they add useful features.
 
-- [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) by DFreds - Adds a sidebar directory of toggleable active effects that can be dragged into Status Effects.
+- [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) by DFreds - Adds a sidebar directory of toggleable active effects. Effects dragged into Status Effects stay linked so edits and toggling stay in sync.
